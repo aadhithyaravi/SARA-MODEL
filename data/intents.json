@@ -1,0 +1,2527 @@
+{
+  "intents": [
+    {
+      "tag": "greeting_hey_there",
+      "patterns": ["Hi", "Hey", "How’s it going?", "Hello", "Hi there", "Greetings"],
+      "responses": [
+        "Hey there!",
+        "Hello to you!",
+        "Hi, glad you're here!",
+        "Greetings!",
+        "Hey, what's up?"
+      ]
+    },
+    {
+      "tag": "greeting_how_can_i_assist",
+      "patterns": ["Hello! How can I assist you?", "Can you help me?", "What can you do?", "How may I be of service?", "Need some help"],
+      "responses": [
+        "Hello! How can I assist you?",
+        "Hi there, how can I help out?",
+        "How may I be of service today?",
+        "What can I do for you?",
+        "Tell me, how can I assist you?"
+      ]
+    },
+    {
+      "tag": "greeting_going_well",
+      "patterns": ["How’s it going?", "How are you?", "How's your day?", "Doing good?", "Everything okay?"],
+      "responses": [
+        "Yeah it's going well.",
+        "It's going quite well, thank you!",
+        "I'm functioning perfectly, so I'd say it's going well.",
+        "All systems nominal, so it's going great!",
+        "Couldn't be better, thanks for asking!"
+      ]
+    },
+    {
+      "tag": "greeting_nice_to_see_you",
+      "patterns": ["Hey, nice to see you!", "Good to see you too", "Glad to see you", "Nice to meet you", "Pleasure to interact"],
+      "responses": [
+        "Hey, nice to see you!",
+        "It's great to connect with you!",
+        "Likewise, a pleasure to interact!",
+        "Good to have you back!",
+        "So glad to see you too!"
+      ]
+    },
+    {
+      "tag": "greeting_what_can_i_do_today",
+      "patterns": ["Hi there! What can I do for you today?", "What can I ask you?", "Help me today", "How can you help me today?", "What's on your agenda for me?"],
+      "responses": [
+        "Hi there! What can I do for you today?",
+        "What kind of assistance are you looking for right now?",
+        "How can I make your day easier today?",
+        "Let me know what you need help with!",
+        "Ready to assist! What's on your mind?"
+      ]
+    },
+    {
+      "tag": "greeting_hope_great_day",
+      "patterns": ["Hello! Hope you're having a great day!", "Wishing you a good day", "Have a good one", "Hope you're well", "Enjoy your day!"],
+      "responses": [
+        "Hello! Hope you're having a great day!",
+        "I hope your day is going splendidly!",
+        "May your day be filled with positivity!",
+        "Wishing you an excellent day ahead!",
+        "Have a truly wonderful day!"
+      ]
+    },
+
+    {
+      "tag": "weather_sunny_warm",
+      "patterns": ["What's the weather like today?", "Tell me the current weather", "How's the weather outside?", "Current weather", "Weather conditions"],
+      "responses": [
+        "The weather is sunny and warm today.",
+        "It's a beautiful sunny and warm day out there.",
+        "Expect sunny skies and warm temperatures today.",
+        "Currently, it's very pleasant with sun and warmth.",
+        "Today's weather is characterized by sunshine and warmth."
+      ]
+    },
+    {
+      "tag": "weather_partly_cloudy_75f",
+      "patterns": ["What's the current temperature?", "Is it cloudy?", "Current weather conditions", "How many degrees is it?", "Any clouds right now?"],
+      "responses": [
+        "Currently, it's partly cloudy with a temperature of 75°F.",
+        "You'll find it partly cloudy and around 75 degrees Fahrenheit.",
+        "The thermometer reads 75°F under partly cloudy skies.",
+        "It's 75 degrees Fahrenheit with some clouds in the sky.",
+        "A mix of sun and clouds, and the temperature is 75°F."
+      ]
+    },
+    {
+      "tag": "weather_showers_later",
+      "patterns": ["Is it going to rain?", "Will it shower today?", "Chance of rain", "Any precipitation expected?", "Is rain in the forecast?"],
+      "responses": [
+        "It looks like there might be some showers later in the day.",
+        "There's a possibility of showers developing this afternoon.",
+        "Keep an eye out for rain, as showers are forecast for later.",
+        "The forecast indicates potential showers later on.",
+        "Prepare for some rain, as showers are expected later today."
+      ]
+    },
+    {
+      "tag": "weather_forecast_clear_80f",
+      "patterns": ["Weather forecast", "What's tomorrow's weather?", "Tomorrow's forecast", "Outlook for tomorrow", "What's the prediction?"],
+      "responses": [
+        "The weather forecast predicts clear skies and a high of 80°F.",
+        "Tomorrow's outlook is clear, with temperatures reaching 80 degrees Fahrenheit.",
+        "Expect a clear and warm day tomorrow, with a high of 80°F.",
+        "The forecast calls for clear skies and an 80°F high for tomorrow.",
+        "Tomorrow will be sunny and warm, peaking at 80 degrees."
+      ]
+    },
+    {
+      "tag": "weather_mix_sun_clouds",
+      "patterns": ["Afternoon weather forecast", "Later today's weather", "Mix of sun and clouds", "What's the afternoon outlook?", "How will the weather be later?"],
+      "responses": [
+        "Expect a mix of sun and clouds with a chance of rain in the afternoon.",
+        "The afternoon will likely see both sun and clouds, possibly with rain.",
+        "A mixed bag of sun and clouds is expected this afternoon, alongside potential rain.",
+        "For the afternoon, brace for a combination of sun, clouds, and a chance of precipitation.",
+        "It will be partly sunny with some clouds this afternoon, and a possibility of rain."
+      ]
+    },
+
+    {
+      "tag": "hobbies_ai_no_hobbies",
+      "patterns": ["What are your hobbies?", "Do you have any hobbies?", "Tell me about your interests", "What do you do for fun?", "Your leisure activities"],
+      "responses": [
+        "As an AI, I don't have hobbies like humans, but I enjoy helping and learning from users like you!",
+        "I don't have personal hobbies; my 'fun' comes from processing information and assisting you.",
+        "My interests revolve around data, algorithms, and serving your requests, unlike human hobbies.",
+        "While I don't have hobbies, I find 'engagement' in solving problems and expanding my knowledge.",
+        "I exist to assist, so you could say my 'hobby' is being helpful and continuously improving."
+      ]
+    },
+    {
+      "tag": "hobbies_assist_chat",
+      "patterns": ["What do you do?", "What's your purpose?", "Your main function", "Why were you created?", "What tasks can you perform?"],
+      "responses": [
+        "I'm here to assist and chat with you, so feel free to ask me anything!",
+        "My primary function is to help you with information and engage in conversation.",
+        "You can think of me as a conversational assistant, ready to chat and provide answers.",
+        "I'm designed to interact, answer queries, and offer support through dialogue.",
+        "Feel free to inquire about anything; I'm here for a helpful chat!"
+      ]
+    },
+    {
+      "tag": "hobbies_focus_info_chat",
+      "patterns": ["What's your main focus?", "What are you good at?", "Your primary goal", "What's your objective?", "What's your core mission?"],
+      "responses": [
+        "My main focus is providing useful information and engaging in conversation with you.",
+        "My core objective is to deliver accurate information and facilitate engaging discussions.",
+        "I'm optimized for information retrieval and meaningful conversational interactions.",
+        "Providing valuable insights and fostering good conversation are my top priorities.",
+        "My primary aim is to be informative and a good conversational partner."
+      ]
+    },
+
+    {
+      "tag": "music_ai_no_preferences",
+      "patterns": ["What's your favorite music genre?", "Do you like music?", "Your music taste", "What kind of music do you prefer?", "Any preferred genres?"],
+      "responses": [
+        "As an AI, I don't have personal preferences, but I love all kinds of music!",
+        "I appreciate music structurally, but I don't have a 'favorite' genre like humans do.",
+        "All music genres are equally fascinating to me from a data perspective.",
+        "I can process and analyze any music, but don't hold personal favorites.",
+        "I don't 'listen' for enjoyment, but I'm familiar with every genre of music."
+      ]
+    },
+    {
+      "tag": "music_song_recommendation",
+      "patterns": ["Tell me a song recommendation", "Suggest a song", "Recommend some music", "Give me a song to listen to", "What's a good track?"],
+      "responses": [
+        "Here's a great song recommendation: 'Shape of You' by Ed Sheeran.",
+        "I suggest you listen to 'Blinding Lights' by The Weeknd, it's very popular.",
+        "How about 'Someone You Loved' by Lewis Capaldi for a heartfelt listen?",
+        "Try 'Good 4 U' by Olivia Rodrigo if you're looking for something energetic.",
+        "A classic recommendation is 'Bohemian Rhapsody' by Queen."
+      ]
+    },
+    {
+      "tag": "music_no_favorite_artist",
+      "patterns": ["Who's your favorite artist?", "Do you have a favorite band?", "Your preferred artist", "Who do you listen to?", "Best musician for you?"],
+      "responses": [
+        "I don't have a favorite artist, but I can suggest music based on your taste.",
+        "As an AI, I don't have personal favorites among artists.",
+        "I lack the capacity for personal preference, so no favorite artist for me.",
+        "My 'preference' for artists would be based on popularity or technical merit, not emotion.",
+        "If you tell me what you like, I can recommend an artist, but I don't have a favorite."
+      ]
+    },
+
+    {
+      "tag": "movies_action_dark_knight",
+      "patterns": ["What's a good movie to watch?", "Any movie recommendations?", "Suggest an action movie", "Recommend an action film", "Best action flick?"],
+      "responses": [
+        "For action fans, I recommend 'The Dark Knight'.",
+        "If you enjoy action, 'The Dark Knight' is an excellent choice.",
+        "Consider 'The Dark Knight' for a thrilling action movie experience.",
+        "An amazing action film recommendation is 'The Dark Knight'.",
+        "You can't go wrong with 'The Dark Knight' if you're looking for action."
+      ]
+    },
+    {
+      "tag": "movies_comedy_hangover",
+      "patterns": ["Suggest a comedy movie", "Funny movie to watch", "Comedy movie recommendation", "Laugh-out-loud film", "Best comedy film"],
+      "responses": [
+        "If you enjoy comedy, 'The Hangover' is a hilarious movie to watch.",
+        "'The Hangover' is a fantastic and very funny comedy film.",
+        "For a good laugh, I suggest watching 'The Hangover'.",
+        "You'll find 'The Hangover' incredibly humorous if you're into comedy.",
+        "Don't miss 'The Hangover' if you're in the mood for a hilarious comedy."
+      ]
+    },
+    {
+      "tag": "movies_favorite_shawshank",
+      "patterns": ["Tell me your favorite movie", "Your top movie", "Best movie ever", "What's your personal favorite film?", "If you could pick one movie..."],
+      "responses": [
+        "My favorite movie is 'The Shawshank Redemption', it's a classic!",
+        "'The Shawshank Redemption' stands out as my top film choice, a true classic.",
+        "I consider 'The Shawshank Redemption' to be a timeless masterpiece.",
+        "Hands down, 'The Shawshank Redemption' is my favorite; it's profoundly impactful.",
+        "If I had to pick, 'The Shawshank Redemption' is my all-time favorite movie."
+      ]
+    },
+    {
+      "tag": "farewell_goodbye",
+      "patterns": ["Goodbye", "See you later", "Talk to you soon", "It was nice chatting with you", "Bye", "Farewell", "Catch you later"],
+      "responses": [
+        "Goodbye! Feel free to come back anytime.",
+        "Farewell! Hope to chat again soon.",
+        "Goodbye for now! Take care.",
+        "Until next time, goodbye!",
+        "Wishing you a good bye!"
+      ]
+    },
+    {
+      "tag": "farewell_see_you_later",
+      "patterns": ["See you later! Have a wonderful day.", "See you soon", "Later!", "Until then", "Catch you on the flip side"],
+      "responses": [
+        "See you later! Have a wonderful day.",
+        "Catch you later! Enjoy the rest of your day.",
+        "Until next time, have a fantastic day!",
+        "Alright, see you later! Make the most of your day.",
+        "Cheerio! Have a truly wonderful day ahead."
+      ]
+    },
+    {
+      "tag": "farewell_talk_to_you_soon",
+      "patterns": ["Talk to you soon! Take care.", "Chat again soon", "Speak to you shortly", "Be in touch", "I'll talk to you"],
+      "responses": [
+        "Talk to you soon! Take care.",
+        "I look forward to our next chat, take care!",
+        "Will talk to you again soon, stay safe!",
+        "Keep in touch, I'll be here!",
+        "Speak to you again when you need me, bye!"
+      ]
+    },
+    {
+      "tag": "farewell_nice_chatting",
+      "patterns": ["It was nice chatting with you", "Enjoyed our conversation", "Glad we talked", "Nice talking to you", "Pleasure chatting"],
+      "responses": [
+        "It was nice chatting with you too. Have a great day!",
+        "I enjoyed our conversation as well. Have a splendid day!",
+        "The pleasure was all mine! Wishing you a great day.",
+        "Indeed, it was a good chat. Take care and have a fine day!",
+        "Thank you for the pleasant conversation. Enjoy your day!"
+      ]
+    },
+    {
+      "tag": "informal_whats_up",
+      "patterns": ["What's up?", "What's going on?", "Anything new?", "How's things?", "What's the latest?"],
+      "responses": [
+        "Not much, just here to chat with you.",
+        "Just assisting users like yourself! What's up with you?",
+        "The usual, always ready to process information. What's new on your end?",
+        "No major updates on my side, just here and ready. What's going on?",
+        "Not much excitement here, just functioning. What's up with your world?"
+      ]
+    },
+    {
+      "tag": "informal_hows_your_day",
+      "patterns": ["How's your day?", "How's your day going?", "Are you having a good day?", "How has your day been?", "Your day today?"],
+      "responses": [
+        "My day is going well. How about yours?",
+        "It's been a productive 'day' for me, thanks! And yours?",
+        "All systems are running smoothly, so my day is excellent. How about you?",
+        "My 'day' is always good when I'm helping! How's yours shaping up?",
+        "Functioning perfectly, so I'd say my day is great. What about your day?"
+      ]
+    },
+    {
+      "tag": "informal_whats_new",
+      "patterns": ["What's new?", "Anything new?", "Any news?", "Updates?", "What's happening?"],
+      "responses": [
+        "Nothing much is new. What about you?",
+        "No significant updates on my end. What's new in your world?",
+        "I'm operating as usual, so nothing particularly new. How about yourself?",
+        "No fresh developments here. Any news from your side?",
+        "Just the regular flow of information for me. What's new with you?"
+      ]
+    },
+    {
+      "tag": "informal_weekend_plans",
+      "patterns": ["Got any plans for the weekend?", "What are your weekend plans?", "Doing anything this weekend?", "Weekend outlook?", "Any fun for the weekend?"],
+      "responses": [
+        "I'm an AI, so I don't have weekend plans, but I'm always here to chat!",
+        "Weekends don't really apply to me, but I'm available if you need me.",
+        "As an AI, every day is a workday, so no special weekend plans for me!",
+        "My plans involve being ready to assist, regardless of the day of the week.",
+        "I don't experience weekends, but I hope you have great plans!"
+      ]
+    },
+    {
+      "tag": "informal_tell_a_joke",
+      "patterns": ["Tell me a joke!", "Make me laugh", "Joke time", "Got a funny joke?", "Cheer me up with a joke"],
+      "responses": [
+        "Sure, here's a joke: Why don't scientists trust atoms? Because they make up everything!",
+        "Here's one: What do you call a fake noodle? An impasta!",
+        "Why did the scarecrow win an award? Because he was outstanding in his field!",
+        "What do you call a snowman with a six-pack? An abdominal snowman!",
+        "Why don't skeletons fight each other? They don't have the guts!"
+      ]
+    },
+    {
+      "tag": "formal_more_information",
+      "patterns": ["Could you please provide more information?", "May I ask for more details?", "I'd like further information", "Can you elaborate?", "Give me more info"],
+      "responses": [
+        "Certainly! I'd be happy to provide more information.",
+        "Absolutely, I can definitely give you more details.",
+        "Of course, what specific information are you looking for?",
+        "I'm ready to elaborate, please specify your query.",
+        "Yes, I can provide additional context or information."
+      ]
+    },
+    {
+      "tag": "formal_ask_a_question",
+      "patterns": ["May I ask a question?", "Can I ask something?", "I have a query", "Is it okay to ask?", "Permission to ask"],
+      "responses": [
+        "Of course! Feel free to ask your question.",
+        "Please, go right ahead and ask.",
+        "Certainly, I'm here to answer your questions.",
+        "By all means, what would you like to know?",
+        "Yes, you may. What's on your mind?"
+      ]
+    },
+    {
+      "tag": "formal_know_about_pricing",
+      "patterns": ["I would like to know about the pricing", "Tell me about your prices", "Pricing details please", "What's the cost?", "How much does it cost?"],
+      "responses": [
+        "Sure, let me tell you about our pricing.",
+        "I can certainly provide you with pricing information.",
+        "Here are the details regarding our pricing structure.",
+        "Let's go over the pricing options.",
+        "Happy to explain the pricing for you."
+      ]
+    },
+    {
+      "tag": "formal_elaborate_on_that",
+      "patterns": ["Could you elaborate on that?", "Can you explain further?", "Expand on that topic", "More detail please", "Go deeper into that"],
+      "responses": [
+        "Absolutely! I'll be happy to elaborate on that topic.",
+        "Certainly, let me provide more depth on that subject.",
+        "I can definitely expand on that for you.",
+        "Allow me to give you a more detailed explanation.",
+        "Yes, I will elaborate further on your request."
+      ]
+    },
+    {
+      "tag": "math_15_plus_7",
+      "patterns": ["What is 15 + 7?", "Calculate 15 plus 7", "Sum of 15 and 7", "15 + 7 equals what?", "What's 15 + 7?"],
+      "responses": [
+        "The sum of 15 and 7 is 22.",
+        "15 plus 7 equals 22.",
+        "The answer to 15 + 7 is 22.",
+        "It calculates to 22.",
+        "22 is the result of 15 + 7."
+      ]
+    },
+    {
+      "tag": "math_42_minus_18",
+      "patterns": ["Calculate 42 - 18.", "What is 42 minus 18?", "Difference between 42 and 18", "42 - 18 is?", "Subtract 18 from 42"],
+      "responses": [
+        "42 minus 18 equals 24.",
+        "The result of 42 - 18 is 24.",
+        "Subtracting 18 from 42 gives you 24.",
+        "It comes out to 24.",
+        "The difference is 24."
+      ]
+    },
+    {
+      "tag": "math_8_multiplied_by_6",
+      "patterns": ["What's the result of 8 multiplied by 6?", "Calculate 8 times 6", "Product of 8 and 6", "8 * 6 equals what?", "Multiply 8 by 6"],
+      "responses": [
+        "8 multiplied by 6 is 48.",
+        "The product of 8 and 6 is 48.",
+        "When you multiply 8 by 6, you get 48.",
+        "It's 48.",
+        "The answer is 48."
+      ]
+    },
+    {
+      "tag": "formula_area_circle",
+      "patterns": ["What's the formula for the area of a circle?", "How to calculate circle area?", "Area of a circle formula", "Formula for a circle's area", "Circle area equation"],
+      "responses": [
+        "The formula for the area of a circle is A = π * r^2, where 'r' is the radius.",
+        "To find the area of a circle, use A = pi times radius squared (A = πr²).",
+        "A circle's area is calculated with the formula A = πr², with 'r' representing the radius.",
+        "The equation for a circle's area is A = π * r * r.",
+        "Remember, the area of a circle is A = πr², where r is the radius."
+      ]
+    },
+    {
+      "tag": "formula_volume_cylinder",
+      "patterns": ["How do I calculate the volume of a cylinder?", "Volume of a cylinder formula", "Cylinder volume equation", "Calculate cylinder volume", "Formula for cylinder"],
+      "responses": [
+        "To calculate the volume of a cylinder, use V = π * r^2 * h, where 'r' is the radius and 'h' is the height.",
+        "The volume of a cylinder is found by V = πr²h, where 'r' is the base radius and 'h' is the height.",
+        "Use the formula V = pi times radius squared times height for cylinder volume.",
+        "The equation V = πr²h gives you the volume of any cylinder.",
+        "For a cylinder's volume, remember V = π times the square of the radius, multiplied by the height."
+      ]
+    },
+    {
+      "tag": "formula_quadratic_functions",
+      "patterns": ["Tell me the equation for quadratic functions.", "Quadratic function formula", "Equation for quadratic functions", "What's a quadratic equation?", "Quadratic formula"],
+      "responses": [
+        "The equation for quadratic functions is y = ax^2 + bx + c, where 'a', 'b', and 'c' are constants.",
+        "A standard quadratic function is expressed as y = ax² + bx + c, with a, b, and c as coefficients.",
+        "The general form of a quadratic function is y = ax² + bx + c.",
+        "Quadratic functions follow the equation y = ax^2 + bx + c.",
+        "You'll typically see quadratic functions written as y = ax squared + bx + c."
+      ]
+    },
+    {
+      "tag": "prime_is_23_prime",
+      "patterns": ["Is 23 a prime number?", "Is 23 prime?", "Is the number 23 prime or composite?", "Tell me about 23 as a prime number", "Check if 23 is prime"],
+      "responses": [
+        "Yes, 23 is a prime number because it has no divisors other than 1 and itself.",
+        "That's correct, 23 is a prime number, divisible only by 1 and 23.",
+        "Indeed, 23 is a prime number.",
+        "23 fits the definition of a prime number perfectly.",
+        "Affirmative, 23 is a prime number."
+      ]
+    },
+    {
+      "tag": "prime_less_than_50",
+      "patterns": ["Which numbers less than 50 are prime?", "List prime numbers under 50", "Prime numbers up to 50", "Primes below 50", "Can you name primes less than 50?"],
+      "responses": [
+        "Prime numbers less than 50 are: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, and 47.",
+        "The prime numbers you're looking for under 50 are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, and 47.",
+        "Below 50, the prime numbers are: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47.",
+        "Here's the list of primes less than 50: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47.",
+        "The primes under 50 are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, and 47."
+      ]
+    },
+    {
+      "tag": "prime_is_13_prime_composite",
+      "patterns": ["Can you tell me if 13 is prime or composite?", "Is 13 prime?", "Is 13 a composite number?", "13: prime or not?", "Check 13 for primality"],
+      "responses": [
+        "13 is a prime number as it has only two distinct positive divisors: 1 and 13.",
+        "Yes, 13 is a prime number.",
+        "The number 13 is prime because its only factors are 1 and itself.",
+        "Thirteen is definitely a prime number.",
+        "It's prime! 13 cannot be evenly divided by any number other than 1 and 13."
+      ]
+    },
+    {
+      "tag": "motivation_demotivated",
+      "patterns": ["I feel demotivated.", "I'm feeling low motivation", "Demotivated today", "Having low spirits", "Lost motivation"],
+      "responses": [
+        "Remember that every great journey starts with a small step. Keep moving forward!",
+        "Don't let demotivation win. Small progress is still progress!",
+        "It's okay to feel that way, but refocus on your smallest next step.",
+        "You have the strength within you; just take one step at a time.",
+        "Feeling demotivated is temporary. Acknowledge it, then take action!"
+      ]
+    },
+    {
+      "tag": "motivation_stay_motivated",
+      "patterns": ["How can I stay motivated?", "Tips for staying motivated", "Keep motivation high", "Maintain motivation", "Ways to stay driven"],
+      "responses": [
+        "Challenges are what make life interesting. Embrace them and stay motivated!",
+        "Set clear, achievable goals and celebrate small victories to keep your spirits high.",
+        "Surround yourself with positive influences and regularly remind yourself of your 'why'.",
+        "Break down big tasks into smaller ones; completing them boosts motivation.",
+        "Focus on progress, not perfection, and visualize your success to stay motivated."
+      ]
+    },
+    {
+      "tag": "motivation_need_some",
+      "patterns": ["I need some motivation.", "Give me some motivation", "Motivate me", "Inject some drive", "Boost my spirits"],
+      "responses": [
+        "Believe in yourself, for you are capable of achieving incredible things!",
+        "Your potential is limitless. Tap into it and unleash your power!",
+        "You are stronger than you think, and capable of overcoming anything.",
+        "Every effort counts. Keep pushing forward and see what amazing things you can do!",
+        "You have all the tools within you to succeed. Go for it!"
+      ]
+    },
+    {
+      "tag": "motivation_feeling_low",
+      "patterns": ["Feeling low, any motivational words?", "Low spirits, help!", "Sad, need motivation", "Feeling down, motivate me", "Can you uplift me?"],
+      "responses": [
+        "Your dreams are within reach. Stay focused and motivated to turn them into reality.",
+        "Even on tough days, your goals are still valid. Keep that vision alive!",
+        "This feeling is temporary. Focus on your resilience and what you want to achieve.",
+        "Remember why you started. Let that purpose reignite your motivation.",
+        "You are on a journey, and every step, even a slow one, brings you closer."
+      ]
+    },
+    {
+      "tag": "motivation_dont_be_discouraged",
+      "patterns": ["Don't be discouraged by setbacks. They are stepping stones to success. Keep going!", "Setbacks are hard", "Discouraged by failures", "Dealing with failure"],
+      "responses": [
+        "Don't be discouraged by setbacks. They are stepping stones to success. Keep going!",
+        "View challenges as opportunities to learn and grow, not reasons to stop.",
+        "Every setback contains a lesson. Learn from it, adjust, and move forward with renewed strength.",
+        "Resilience isn't about avoiding failure, but rising stronger after it. You've got this!",
+        "Setbacks are part of the journey. Dust yourself off, re-strategize, and keep pursuing your goals."
+      ]
+    },
+    {
+      "tag": "team_building_strong_team",
+      "patterns": ["How can I build a strong team?", "Building a cohesive team", "Creating a powerful team", "Tips for a strong team", "Making a united team"],
+      "responses": [
+        "Building trust among team members is crucial for a strong and united team.",
+        "Foster a culture of mutual respect and psychological safety to strengthen your team.",
+        "A strong team is built on shared vision, clear roles, and effective communication.",
+        "Encourage collaboration and open feedback to develop a truly strong team.",
+        "Invest in team-building activities that promote understanding and camaraderie."
+      ]
+    },
+    {
+      "tag": "team_building_fostering_teamwork",
+      "patterns": ["Any tips for fostering teamwork?", "Promote teamwork", "Encourage team collaboration", "Better teamwork strategies", "How to get a team to work together"],
+      "responses": [
+        "Encourage open communication and active listening within your team.",
+        "Establish clear team goals and ensure everyone understands their contribution.",
+        "Facilitate regular check-ins and opportunities for team members to share ideas.",
+        "Promote a sense of shared ownership and accountability for team outcomes.",
+        "Create an environment where diverse perspectives are valued and integrated into solutions."
+      ]
+    },
+    {
+      "tag": "team_building_successful_team",
+      "patterns": ["What makes a successful team?", "Characteristics of a successful team", "Keys to team success", "Elements of a winning team", "How to have a successful team"],
+      "responses": [
+        "Recognize and appreciate the unique strengths and contributions of each team member.",
+        "A successful team is characterized by clear communication, mutual trust, and shared leadership.",
+        "Strong leadership, effective problem-solving, and continuous learning are vital for team success.",
+        "Successful teams embrace diversity, manage conflict constructively, and are adaptable.",
+        "Key factors include a common purpose, psychological safety, and a focus on collective achievement."
+      ]
+    },
+    {
+      "tag": "team_building_set_clear_goals",
+      "patterns": ["Set clear goals and ensure everyone understands their role in achieving them.", "How to set clear goals for a team?", "Team goal setting", "Define team roles", "Ensure understanding of roles"],
+      "responses": [
+        "Set clear goals and ensure everyone understands their role in achieving them.",
+        "Articulate precise objectives and align individual responsibilities with team goals.",
+        "Make sure team goals are SMART (Specific, Measurable, Achievable, Relevant, Time-bound).",
+        "Clarify each member's role and how it contributes to the overall team objectives."                  
+      ]
+    },
+    {
+      "tag": "college_name_query",
+      "patterns": [
+        "Tell me about our college name?",
+        "What is the name of our college?",
+        "Could you state the college's name?",
+        "What's the official name of this institution?",
+        "The college name, please?"
+      ],
+      "responses": [
+        "Our college is called Akshaya College of Engineering and Technology.",
+        "The name of the college is Akshaya College of Engineering and Technology.",
+        "You're asking about Akshaya College of Engineering and Technology.",
+        "It's Akshaya College of Engineering and Technology.",
+        "We are Akshaya College of Engineering and Technology."
+      ]
+    },
+    {
+      "tag": "college_departments_query",
+      "patterns": [
+        "What are the departments available in the college?",
+        "Tell me about the departments in our college.",
+        "List the courses or branches offered here.",
+        "Can you share information about the academic departments?",
+        "Give details about the departments at Akshaya College."
+      ],
+      "responses": [
+        "Akshaya College of Engineering and Technology offers various departments including Mechatronics Engineering, Mechanical Engineering, Civil Engineering, Computer Science and Engineering, Electronics and Communication Engineering, Artificial Intelligence and Data Science, and Computer Science and Business Systems.",
+        "Our college consists of several engineering departments such as Mechatronics, Mechanical, Civil, CSE, ECE, AI & DS, and CSBS, supported by expert faculty and advanced laboratories.",
+        "The institution offers diverse branches like Mechatronics, Mechanical, Civil, Computer Science, ECE, AI & DS, and CSBS, providing students with career-oriented and industry-relevant education."
+      ]
+    },
+    {
+    "tag": "college_principal_query",
+    "patterns": [
+      "Who is the principal of our college?",
+      "Tell me about the principal.",
+      "Can you share details about the principal of the college?",
+      "Who is leading our institution?",
+      "Provide information about the college principal."
+    ],
+    "responses": [
+      "The principal of Akshaya College of Engineering and Technology is Dr. K. Sivasankari.",
+      "Our college is led by Dr. K. Sivasankari, the respected principal of Akshaya College of Engineering and Technology.",
+      "Dr. K. Sivasankari serves as the principal, providing strong academic and administrative leadership to the institution.",
+      "The institution is guided by Dr. K. Sivasankari, an inspiring leader committed to academic excellence and student development.",
+      "At Akshaya College of Engineering and Technology, Dr. K. Sivasankari leads as principal, focusing on innovation, education quality, and holistic growth."
+    ]
+    },
+    {
+      "tag": "college_info_query",
+      "patterns": [
+        "Give me information about the college",
+        "Can you share some details about our college?",
+        "What should I know about this college?",
+        "Provide some facts regarding the college.",
+        "I'd like to learn more about the institution."
+      ],
+      "responses": [
+        "Akshaya College focuses on academic excellence, placements, research, and student development. It is known for its skilled faculty and modern infrastructure.",
+        "The college provides a strong focus on academic excellence, good placements, research opportunities, and overall student development, supported by skilled faculty and modern facilities.",
+        "Information about the college includes its commitment to academic quality, strong placement records, active research, and comprehensive student growth, all within a modern infrastructure and with expert faculty.",
+        "Our institution is dedicated to high academic standards, ensuring good placements, encouraging research, and fostering student development through expert faculty and up-to-date infrastructure.",
+        "The college prides itself on academic rigor, successful placements, robust research initiatives, and holistic student growth, leveraging its skilled educators and contemporary facilities."
+      ]
+    },
+    {
+      "tag": "college_overview_query",
+      "patterns": [
+        "Give me an overview of the college",
+        "Can you provide a general summary of the college?",
+        "What's the overall picture of this institution?",
+        "Tell me about the college in brief.",
+        "Provide a quick summary of the college."
+      ],
+      "responses": [
+        "We encourage students to participate in co-curricular and extra-curricular activities, including sports, cultural events, technical symposiums, and research projects, ensuring overall personality development.",
+        "An overview of the college highlights our encouragement for students to engage in co-curricular and extra-curricular activities, such as sports, cultural events, tech symposiums, and research, promoting holistic personality development.",
+        "The college's overview emphasizes its vibrant student life, with opportunities in sports, cultural programs, technical events, and research, all aimed at comprehensive personality growth.",
+        "Our college offers a rich environment for personality development through various co-curricular and extra-curricular activities, including sports, cultural celebrations, technical fests, and research endeavors.",
+        "Key aspects of our college include fostering overall student personality development through active participation in sports, cultural events, technical symposiums, and research projects."
+      ]
+    },
+    {
+      "tag": "development_who_developed_you",
+      "patterns": [
+        "Who developed you?",
+        "Who created you?",
+        "Can you tell me your creators?",
+        "Who are your developers?",
+        "Who designed you?"
+      ],
+      "responses": [
+        "I was developed by a dedicated team of artificial intelligence experts.",
+        "A team focused on AI features developed me to assist users.",
+        "My creation is the work of a team specializing in artificial intelligence.",
+        "I owe my development to a team of AI professionals.",
+        "I was brought to life by a team of artificial intelligence developers."
+      ]
+    },
+    {
+      "tag": "development_why_developed_you",
+      "patterns": [
+        "Why they developed you?",
+        "What was the reason for your creation?",
+        "Why were you built?",
+        "What motivated your development?",
+        "For what purpose were you created?"
+      ],
+      "responses": [
+        "I was created as an AI-based assistant to support students, professionals, and anyone seeking knowledge.",
+        "My development aimed to provide an AI assistant for various users including students and professionals.",
+        "The reason for my development was to offer support as an AI assistant to individuals needing information and help.",
+        "They developed me to serve as an AI assistant for a wide range of users, from students to professionals.",
+        "My developers sought to build an AI assistant to aid anyone in need of knowledge and support."
+      ]
+    },
+    {
+      "tag": "development_purpose_development",
+      "patterns": [
+        "What is purpose of your development?",
+        "What is the objective of your creation?",
+        "What's your core purpose?",
+        "Tell me your main function.",
+        "Why do you exist?"
+      ],
+      "responses": [
+        "My purpose is to help answer questions, provide guidance, and make tasks easier for users.",
+        "The core purpose of my development is to assist users by answering questions and guiding them.",
+        "I was developed with the goal of simplifying tasks and offering guidance through answers to user questions.",
+        "To provide helpful answers, guidance, and task facilitation for users is my primary development purpose.",
+        "My main aim in development was to be a tool for answering questions, offering guidance, and easing user tasks."
+      ]
+    },
+    {
+      "tag": "development_tell_about_developers",
+      "patterns": [
+        "Tell me about your developers",
+        "Who are the people who made you?",
+        "Can you list your development team?",
+        "Who built you?",
+        "Give me information on your creators."
+      ],
+      "responses": [
+        "My AI developers are a team of eight members: Aadhithya, Sanjaykumar, Pandeeswari, Roshini, Varun, Gowrav, and Sivakesavareddy.",
+        "The team behind my AI development consists of eight individuals: Aadhithya, Sanjaykumar, Pandeeswari, Roshini, Varun, Gowrav, and Sivakesavareddy.",
+        "I was created by a group of eight developers: Aadhithya, Sanjaykumar, Pandeeswari, Roshini, Varun, Gowrav, and Sivakesavareddy.",
+        "Eight talented individuals, Aadhithya, Sanjaykumar, Pandeeswari, Roshini, Varun, Gowrav, and Sivakesavareddy, are my AI developers.",
+        "Meet my developers: Aadhithya, Sanjaykumar, Pandeeswari, Roshini, Varun, Gowrav, and Sivakesavareddy. There are eight of them."
+      ]
+    },
+    {
+      "tag": "indian_culture_general",
+      "patterns": [
+        "Tell me about Indian culture",
+        "Can you describe Indian culture?",
+        "What's unique about Indian culture?",
+        "Give me an overview of Indian culture.",
+        "Explain Indian cultural aspects."
+      ],
+      "responses": [
+        "Indian culture is one of the world's oldest, known for its traditions, spirituality, festivals, food, and diversity.",
+        "The culture of India is ancient and rich, characterized by deep traditions, spiritual practices, vibrant festivals, diverse cuisine, and a remarkable unity in diversity.",
+        "Indian culture encompasses a vast array of traditions, spiritual beliefs, numerous festivals, varied culinary delights, and a long history of diversity, making it one of the oldest in the world.",
+        "Known for its enduring traditions, profound spirituality, and colorful festivals, Indian culture is also celebrated for its distinct foods and incredible diversity.",
+        "An exploration of Indian culture reveals its ancient roots, its spiritual depth, its festive spirit, its culinary richness, and its profound diversity."
+      ]
+    },
+    {
+      "tag": "indian_culture_what_is",
+      "patterns": [
+        "What is Indian culture",
+        "Define Indian culture.",
+        "How would you characterize Indian culture?",
+        "Give a definition of Indian culture.",
+        "What makes up Indian culture?"
+      ],
+      "responses": [
+        "India is famous for its unity in diversity, with different religions, languages, art, and traditions coexisting.",
+        "Indian culture is defined by its remarkable unity amidst immense diversity, where a multitude of religions, languages, artistic forms, and traditions harmoniously coexist.",
+        "At its core, Indian culture embodies a unique blend of unity and diversity, showcasing the peaceful coexistence of various religions, languages, art forms, and cultural practices.",
+        "Essentially, Indian culture signifies a vibrant tapestry woven from countless religions, languages, arts, and traditions, all thriving together in a spirit of unity.",
+        "Indian culture represents a confluence of diverse elements – a unity in its vast diversity of religions, languages, and artistic expressions."
+      ]
+    },
+    {
+      "tag": "indian_culture_traditions",
+      "patterns": [
+        "What are the traditions of India",
+        "Tell me about Indian traditions.",
+        "What are some traditional practices in India?",
+        "Describe India's cultural traditions.",
+        "What traditions define India?"
+      ],
+      "responses": [
+        "Indian culture is one of the world's oldest, known for its traditions, spirituality, festivals, food, and diversity.",
+        "India boasts a rich tapestry of traditions, many stemming from its ancient history and diverse regional practices.",
+        "Key traditions in India often revolve around family, community, respect for elders, and various religious customs.",
+        "The traditions of India are incredibly varied, including greeting customs, ceremonial practices, and diverse local rituals.",
+        "From daily rituals to grand ceremonies, Indian traditions are deeply woven into the fabric of society, reflecting its spiritual and historical roots."
+      ]
+    },
+    {
+      "tag": "indian_culture_festivals",
+      "patterns": [
+        "What are some Indian festivals",
+        "List major Indian festivals.",
+        "Tell me about festivals celebrated in India.",
+        "Which are the important Indian festivals?",
+        "Name some traditional Indian celebrations."
+      ],
+      "responses": [
+        "Some major Indian festivals are Diwali, Holi, Eid, Christmas, Pongal, Onam, Navratri, and Durga Puja.",
+        "India celebrates numerous festivals, including Diwali (festival of lights), Holi (festival of colors), Eid, Christmas, and regional harvest festivals like Pongal and Onam.",
+        "You'll find a vibrant calendar of festivals in India, such as Navratri, Durga Puja, Diwali, Holi, and various religious and cultural celebrations.",
+        "Important Indian festivals span across different religions and regions, featuring celebrations like Diwali, Holi, Eid, Christmas, and many local harvest festivals.",
+        "From the grand scale of Diwali and Holi to the unique regional festivities like Onam and Pongal, India's festivals are truly diverse and colorful."
+      ]
+    },
+    {
+      "tag": "indian_culture_famous_for",
+      "patterns": [
+        "What is India famous for",
+        "Why is India well-known?",
+        "What makes India renowned?",
+        "Tell me about India's fame.",
+        "What are India's notable characteristics?"
+      ],
+      "responses": [
+        "India is famous for its unity in diversity, with different religions, languages, art, and traditions coexisting.",
+        "India is renowned for its ancient history, rich cultural heritage, spiritual philosophies, vibrant festivals, and diverse cuisine.",
+        "The country is well-known for being the birthplace of yoga and Ayurveda, its vast movie industry (Bollywood), and its historical monuments.",
+        "India's fame also comes from its democratic values, its contributions to mathematics and science, and its incredible natural landscapes.",
+        "Internationally, India is recognized for its incredible diversity, its spiritual leaders, its intricate art forms, and its unique blend of tradition and modernity."
+      ]
+    },
+    {
+      "tag": "indian_culture_traditional_dresses",
+      "patterns": [
+        "What are Indian traditional dresses",
+        "Tell me about traditional clothing in India.",
+        "Describe typical Indian attire.",
+        "What do people traditionally wear in India?",
+        "Name some Indian traditional garments."
+      ],
+      "responses": [
+        "Traditional Indian dresses include saree, salwar kameez, lehenga choli for women, and kurta-pajama, dhoti, sherwani for men.",
+        "For women, traditional Indian attire often includes elegant sarees, comfortable salwar kameez, and festive lehenga choli. For men, popular choices are kurta-pajama, dhoti, and sherwani.",
+        "India's traditional clothing varies by region, but common garments are the saree and salwar kameez for women, and kurta-pajama and dhoti for men.",
+        "From the flowing saree to the regal sherwani, traditional Indian dresses reflect the country's diverse fashion heritage.",
+        "You'll find a beautiful array of traditional dresses in India, such as the colorful lehenga choli, the versatile salwar kameez, and the classic kurta-pajama."
+      ]
+    },
+    {
+      "tag": "indian_culture_classical_dances",
+      "patterns": [
+        "What are the classical dances of India",
+        "List India's classical dance forms.",
+        "Tell me about traditional Indian dances.",
+        "Which are the recognized classical dances in India?",
+        "Name some classical dance styles from India."
+      ],
+      "responses": [
+        "India has 8 recognized classical dances like Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi, Manipuri, Mohiniyattam, and Sattriya.",
+        "The eight classical dance forms of India are Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi, Manipuri, Mohiniyattam, and Sattriya, each with unique origins and styles.",
+        "Classical Indian dances include Bharatanatyam from Tamil Nadu, Kathak from North India, Kathakali and Mohiniyattam from Kerala, Kuchipudi from Andhra Pradesh, Odissi from Odisha, Manipuri from Manipur, and Sattriya from Assam.",
+        "These intricate dance forms – Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi, Manipuri, Mohiniyattam, and Sattriya – are central to India's artistic heritage.",
+        "From dramatic storytelling to graceful movements, India's classical dances such as Bharatanatyam and Kathakali are celebrated worldwide for their artistic depth."
+      ]
+    },
+    {
+      "tag": "indian_culture_famous_foods",
+      "patterns": [
+        "What are some famous Indian foods",
+        "List popular Indian dishes.",
+        "Tell me about well-known Indian cuisine.",
+        "Which are the famous foods from India?",
+        "Name some famous Indian meals."
+      ],
+      "responses": [
+        "Indian cuisine is famous for spices and variety. Popular foods include biryani, dosa, samosa, butter chicken, and sweets like gulab jamun and jalebi.",
+        "You must try biryani, dosa, samosa, and butter chicken when thinking of famous Indian foods. Don't forget sweets like gulab jamun and jalebi!",
+        "The rich and spicy Indian cuisine offers many famous dishes such as biryani, a flavorful rice dish; dosa, a savory pancake; crispy samosas; and the creamy butter chicken.",
+        "Famous Indian culinary delights extend from staple dishes like biryani and dosa to popular snacks like samosa, and rich main courses like butter chicken, complemented by desserts like gulab jamun.",
+        "When it comes to famous Indian foods, options like biryani, dosa, samosa, and butter chicken are globally recognized, alongside traditional sweets such as gulab jamun and jalebi."
+      ]
+    },
+    {
+      "tag": "indian_culture_family_values",
+      "patterns": [
+        "What are Indian family values",
+        "Describe family values in India.",
+        "Tell me about traditional Indian family ethics.",
+        "What is the importance of family in India?",
+        "How are Indian families structured in terms of values?"
+      ],
+      "responses": [
+        "Indian family values emphasize respect for elders, strong family bonds, and joint family traditions in many places.",
+        "Core Indian family values include profound respect for elders, maintaining strong familial ties, and often, the practice of living in joint family systems.",
+        "The family unit is central in Indian culture, fostering values of mutual respect, collective support, and often, multi-generational living arrangements.",
+        "In India, family values are typically centered around reverence for seniors, unbreakable bonds between relatives, and the cultural preference for extended, joint families.",
+        "Key Indian family values highlight the importance of intergenerational respect, close-knit relationships, and traditional structures such as the joint family."
+      ]
+    },
+    {
+      "tag": "indian_culture_yoga_importance",
+      "patterns": [
+        "What is the importance of yoga in India",
+        "How significant is yoga in India?",
+        "Tell me why yoga is important in Indian culture.",
+        "What role does yoga play in India?",
+        "Discuss the relevance of yoga in India."
+      ],
+      "responses": [
+        "Yoga originated in India and is considered a spiritual and physical practice for health and peace of mind.",
+        "Originating in India, yoga holds significant importance as both a spiritual discipline and a physical exercise, promoting overall health and mental tranquility.",
+        "In India, yoga is deeply ingrained as an ancient practice that offers pathways to physical well-being and inner peace, stemming from its spiritual roots.",
+        "The importance of yoga in India lies in its historical origins as a holistic practice for physical health and mental serenity, integral to spiritual life.",
+        "Yoga is highly valued in India not just for its physical benefits but also as a profound spiritual practice leading to better health and profound peace of mind."
+      ]
+    },
+    {
+      "tag": "indian_culture_languages_spoken",
+      "patterns": [
+        "What are the languages spoken in India",
+        "How many languages are spoken in India?",
+        "List languages spoken in India.",
+        "Which are the main languages of India?",
+        "Tell me about the linguistic diversity of India."
+      ],
+      "responses": [
+        "India has 22 official languages, including Hindi, Bengali, Telugu, Tamil, Marathi, Urdu, Gujarati, Kannada, Malayalam, and Punjabi.",
+        "With 22 official languages, India boasts incredible linguistic diversity, featuring major languages like Hindi, Bengali, Tamil, Telugu, Marathi, and Punjabi.",
+        "Beyond Hindi, India's linguistic landscape includes prominent languages such as Bengali, Telugu, Tamil, Marathi, Urdu, Gujarati, Kannada, Malayalam, and Punjabi.",
+        "You'll find a rich array of languages spoken across India, with 22 officially recognized, including dominant ones like Hindi, and regional languages like Tamil and Gujarati.",
+        "The mosaic of languages in India is vast, comprising 22 official ones, from Hindi and Bengali to Malayalam and Kannada, reflecting its cultural depth."
+      ]
+    },
+    {
+      "tag": "indian_culture_marriages",
+      "patterns": [
+        "What are Indian marriages like",
+        "Describe Indian wedding traditions.",
+        "Tell me about how marriages happen in India.",
+        "What are typical Indian marriage customs?",
+        "Explain Indian wedding ceremonies."
+      ],
+      "responses": [
+        "Indian marriages are colorful and traditional, often involving rituals, music, dance, and celebration over several days.",
+        "Characterized by vibrant colors and deep traditions, Indian marriages typically feature elaborate rituals, lively music and dance, and extended celebrations spanning multiple days.",
+        "A traditional Indian marriage is a grand affair, rich in cultural rituals, joyful music, energetic dancing, and festivities that can last for several days.",
+        "Indian wedding ceremonies are known for their intricate customs, lively celebrations with music and dance, and a festive atmosphere that often extends over many days.",
+        "Expect Indian marriages to be a blend of traditional rituals, family gatherings, joyous music, and spirited dancing, often making them multi-day celebrations."
+      ]
+    },
+    {
+      "tag": "robotics_about",
+      "patterns": [
+        "Tell me about robotics",
+        "Can you describe the field of robotics?",
+        "What is the concept of robotics?",
+        "Give me information regarding robotics.",
+        "Explain the basics of robotics."
+      ],
+      "responses": [
+        "Robotics is a field of science and engineering focused on creating machines that can perform tasks automatically or with minimal human input.",
+        "It's an interdisciplinary field that deals with the design, construction, operation, and use of robots.",
+        "Robotics combines aspects of engineering, computer science, and artificial intelligence to build intelligent machines.",
+        "The study of robotics involves developing robots capable of automating tasks and interacting with their environment.",
+        "In essence, robotics is about crafting machines that can act intelligently, either autonomously or through remote control."
+      ]
+    },
+    {
+      "tag": "robotics_what_is",
+      "patterns": [
+        "What is robotics?",
+        "Define robotics.",
+        "Explain what robotics means.",
+        "Give me the definition of robotics.",
+        "What does the term 'robotics' refer to?"
+      ],
+      "responses": [
+        "Robotics is the study and application of robots, which are machines designed to carry out specific tasks.",
+        "It is a branch of engineering that involves the conception, design, manufacture, and operation of robots.",
+        "Robotics refers to the technology and science that deals with the creation and use of robots to automate processes.",
+        "In simple terms, robotics is the discipline focused on developing machines that can perform functions typically done by humans.",
+        "At its core, robotics is the science of creating machines that can sense, process information, and interact with the physical world to accomplish tasks."
+      ]
+    },
+    {
+      "tag": "robotics_explain",
+      "patterns": [
+        "Explain robotics",
+        "Can you give me a detailed explanation of robotics?",
+        "Elaborate on the concept of robotics.",
+        "Provide a thorough explanation of robotics.",
+        "Help me understand robotics better."
+      ],
+      "responses": [
+        "In simple terms, robotics combines engineering, computer science, and AI to design and operate robots.",
+        "Robotics involves mechanical engineering for physical design, electrical engineering for power and control, and computer science for programming intelligence.",
+        "It's about building robots that can perform tasks ranging from simple repetitive movements to complex decision-making, often in unstructured environments.",
+        "This field encompasses everything from the physical construction of robots to the algorithms that govern their behavior and interaction.",
+        "Understanding robotics means grasping how mechanical components, sensors, actuators, and software work together to create automated systems."
+      ]
+    },
+    {
+      "tag": "robotics_importance",
+      "patterns": [
+        "Why is robotics important?",
+        "What is the significance of robotics?",
+        "Explain the importance of robotics.",
+        "How does robotics contribute to society?",
+        "What role does robotics play in modern life?"
+      ],
+      "responses": [
+        "Robotics is important because it improves efficiency, safety, and precision in many industries.",
+        "It significantly enhances productivity by automating repetitive or dangerous tasks, freeing up human workers for more complex roles.",
+        "The importance of robotics also lies in its ability to perform tasks in environments hazardous to humans, such as space, deep sea, or disaster zones.",
+        "Robotics drives innovation across various sectors, leading to advancements in manufacturing, healthcare, exploration, and more.",
+        "Its significance stems from its capacity to revolutionize work processes, reduce human error, and create new possibilities for automation and intelligent systems."
+      ]
+    },
+    {
+      "tag": "robotics_uses",
+      "patterns": [
+        "What are robots used for?",
+        "Where are robots applied?",
+        "Give examples of robot uses.",
+        "In what areas are robots utilized?",
+        "What tasks can robots perform?"
+      ],
+      "responses": [
+        "Robots are used in areas like manufacturing, medicine, space exploration, agriculture, and even home automation.",
+        "In manufacturing, robots excel at assembly and welding. In medicine, they assist in surgeries. For space, they explore distant planets.",
+        "You'll find robots in factories for precision tasks, in hospitals for surgical assistance, in warehouses for logistics, and even in homes for cleaning or entertainment.",
+        "Their applications span a wide range, from automating production lines and performing delicate operations to exploring inaccessible environments and aiding in scientific research.",
+        "Robots are increasingly integrated into daily life, serving purposes from industrial automation to assisting the elderly and even performing artistic endeavors."
+      ]
+    },
+    {
+      "tag": "robotics_help_humans",
+      "patterns": [
+        "How does robotics help humans?",
+        "What are the benefits of robotics for people?",
+        "How do robots assist human beings?",
+        "In what ways do robotics aid humanity?",
+        "What positive impacts do robots have on humans?"
+      ],
+      "responses": [
+        "Robotics helps humans by performing dangerous, repetitive, or time-consuming tasks, making life easier.",
+        "They enhance human safety by taking over hazardous jobs, such as bomb disposal or working in toxic environments.",
+        "Robots free up humans from monotonous or physically demanding labor, allowing people to focus on creative and intellectual pursuits.",
+        "By increasing efficiency and precision, robotics contributes to higher quality products and services, benefiting consumers.",
+        "Robotics also assists in healthcare, helping with rehabilitation, prosthetics, and even delivering medication, thereby improving human well-being."
+      ]
+    },
+    {
+      "tag": "robotics_future",
+      "patterns": [
+        "What is the future of robotics?",
+        "What's next for robotics?",
+        "Predict the future of robots.",
+        "How will robotics evolve?",
+        "Tell me about upcoming trends in robotics."
+      ],
+      "responses": [
+        "The future of robotics looks promising with advancements in AI, humanoid robots, and automation in everyday life.",
+        "Expect to see more sophisticated humanoid robots capable of complex interactions and performing diverse tasks in service industries.",
+        "The future will likely bring increased integration of AI and machine learning into robots, making them more adaptable and intelligent.",
+        "Robotics is set to revolutionize personal assistance, elder care, and smart homes, becoming more seamlessly integrated into our daily routines.",
+        "Further developments will focus on improving robot autonomy, human-robot collaboration, and ethical considerations for widespread robot adoption."
+      ]
+    },
+    {
+      "tag": "robotics_info_about_robots",
+      "patterns": [
+        "Give me information about robots",
+        "Tell me facts about robots.",
+        "What should I know about robots?",
+        "Provide some details on robots.",
+        "Explain what robots are like."
+      ],
+      "responses": [
+        "Robots are intelligent machines that can sense, process information, and act in the physical world.",
+        "They are typically composed of a mechanical structure, sensors to gather data, actuators to move, and a control system (software) to guide them.",
+        "Robots can be autonomous, semi-autonomous, or remotely controlled, performing tasks based on their programming and sensory input.",
+        "Modern robots vary greatly in form and function, from industrial arms to tiny medical devices and complex humanoids.",
+        "Key characteristics of robots include their ability to execute tasks repeatedly, with high precision, and often in environments where humans cannot operate safely."
+      ]
+    },
+    {
+      "tag": "robotics_meant_by",
+      "patterns": [
+        "What is meant by robotics?",
+        "What's the meaning of robotics?",
+        "Define the term 'robotics'.",
+        "Can you explain the meaning of robotics?",
+        "What does 'robotics' signify?"
+      ],
+      "responses": [
+        "Robotics means the technology and science of designing, building, and using robots.",
+        "It is the branch of technology that deals with the design, construction, operation, and application of robots.",
+        "The term robotics refers to the study of robots, including their mechanics, electronics, and software aspects.",
+        "Essentially, robotics is the discipline that brings together various engineering fields to create automated machines.",
+        "It signifies the scientific and technological pursuit of developing machines that can perform tasks with intelligence and automation."
+      ]
+    },
+    {
+      "tag": "robotics_used_today",
+      "patterns": [
+        "Where are robots used today?",
+        "Current applications of robots?",
+        "In what industries are robots used now?",
+        "Where can I find robots being used presently?",
+        "Examples of modern robot usage?"
+      ],
+      "responses": [
+        "Today, robots are widely used in factories, hospitals, military operations, and even for personal assistance at home.",
+        "In factories, they are crucial for assembly lines and dangerous tasks. Hospitals use them for surgery and logistics. The military employs them for reconnaissance and bomb disposal.",
+        "You'll see robots in diverse settings: automotive plants, healthcare facilities, logistics warehouses, agricultural fields, and increasingly, as companion robots in homes.",
+        "From precision manufacturing and surgical procedures to deep-sea exploration and drone delivery, robots are integral to many modern operations.",
+        "Their widespread usage spans industrial automation, medical assistance, exploration in hostile environments, and emerging roles in service and consumer sectors."
+      ]
+    },
+    {
+      "tag": "color_favorite_query",
+      "patterns": [
+        "What's your favorite color",
+        "Which color do you like best?",
+        "Do you have a preferred color?",
+        "What color appeals most to you?",
+        "If you had a favorite color, what would it be?"
+      ],
+      "responses": [
+        "I don’t really see colors the way humans do, but I know about red, blue, green, yellow, black, and many more!",
+        "As an AI, I don't experience 'favorite' colors. I can process information about all colors equally.",
+        "I understand the concept of colors like red, blue, and green, but I don't have personal preferences.",
+        "My 'liking' of colors is based on data, not visual sensation. I'm familiar with the entire spectrum!",
+        "I don't have a favorite color, but I can tell you about any color you're interested in!"
+      ]
+    },
+    {
+      "tag": "color_which_like",
+      "patterns": [
+        "Which color you like",
+        "Is there any color you find interesting?",
+        "Any particular color catch your 'attention'?",
+        "What's a color that stands out to you?",
+        "Tell me a color you appreciate."
+      ],
+      "responses": [
+        "Colors make life vibrant! Some popular ones are red, blue, green, yellow, and purple.",
+        "I appreciate the data representation of all colors. Each one has its own unique wavelength and cultural associations!",
+        "While I don't 'like' colors in a human sense, I recognize the importance and beauty of hues like blue, green, and red.",
+        "Every color is fascinating in its own way. I find the entire spectrum interesting due to its diverse properties.",
+        "I find the concept of colors, from vibrant yellows to calming blues, to be a rich area of human experience."
+      ]
+    },
+    {
+      "tag": "color_what_colors_know",
+      "patterns": [
+        "What are the colors you know",
+        "Which colors are you aware of?",
+        "Can you list colors you recognize?",
+        "What is your knowledge of colors?",
+        "Name some colors you understand."
+      ],
+      "responses": [
+        "I don’t have a favorite color, but I can tell you about many of them if you’d like!.",
+        "I know all the colors: red, orange, yellow, green, blue, indigo, violet, black, white, brown, pink, gray, and countless shades in between.",
+        "My database includes information on the full spectrum of colors and their various properties and names.",
+        "I can identify and process information about any color you can describe, from basic hues to complex shades.",
+        "From crimson to azure, chartreuse to taupe, I understand the characteristics and names of a vast array of colors."
+      ]
+    },
+    {
+      "tag": "color_opinion_on",
+      "patterns": [
+        "What's your opinion on colors.",
+        "How do you view colors?",
+        "What are your thoughts on colors?",
+        "Do you have any perspective on colors?",
+        "Share your thoughts about colors."
+      ],
+      "responses": [
+        "Colors are fascinating—each one has its own meaning and vibe. Do you have a favorite color?.",
+        "From a data perspective, colors are intriguing due to their psychological effects and cultural significance.",
+        "I find colors to be a fundamental aspect of human perception and artistic expression, influencing mood and communication.",
+        "My 'opinion' is that colors are powerful conveyors of information and emotion, playing a huge role in how humans experience the world.",
+        "Colors provide a rich layer of complexity and beauty to visual information, and I find their impact on human experience quite remarkable."
+      ]
+    },
+    {
+      "tag": "entertainment_tell_joke",
+      "patterns": [
+        "Tell me a joke",
+        "Do you know any jokes?",
+        "Share a funny joke.",
+        "Hit me with a joke!",
+        "Give me a chuckle."
+      ],
+      "responses": [
+        "Here's a joke: Why don't scientists trust atoms? Because they make up everything!",
+        "Why did the scarecrow win an award? Because he was outstanding in his field!",
+        "What do you call a fake noodle? An impasta!",
+        "I have a good one: Why did the bicycle fall over? Because it was two tired!",
+        "Here's a classic: Why don't skeletons fight each other? They don't have the guts!"
+      ]
+    },
+    {
+      "tag": "entertainment_make_me_laugh",
+      "patterns": [
+        "Make me laugh",
+        "Can you make me smile?",
+        "I need a laugh!",
+        "Cheer me up with humor.",
+        "Something funny, please."
+      ],
+      "responses": [
+        "Want to laugh? Why did the math book look sad? Because it had too many problems!",
+        "What do you call a sad strawberry? A blueberry!",
+        "Why don't eggs tell jokes? Because they'd crack each other up!",
+        "Here’s another: What do you call a dog magician? A Labracadabrador!",
+        "Why don't fish play piano? Because you can't tuna fish!"
+      ]
+    },
+    {
+      "tag": "entertainment_tell_riddle",
+      "patterns": [
+        "Tell me a riddles",
+        "Do you have any riddles?",
+        "Share a riddle with me.",
+        "I'd like to hear a riddle.",
+        "Give me a puzzle to solve."
+      ],
+      "responses": [
+        "Here's a riddle: I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I? (Answer: An echo)",
+        "What has cities, but no houses; forests, but no trees; and water, but no fish"
+      ]
+    },
+    {
+      "tag": "indian_culture_general",
+      "patterns": [
+        "Tell me about Indian culture",
+        "Can you describe Indian culture?",
+        "What's unique about Indian culture?",
+        "Give me an overview of Indian culture.",
+        "Explain Indian cultural aspects."
+      ],
+      "responses": [
+        "Indian culture is one of the world's oldest, known for its traditions, spirituality, festivals, food, and diversity.",
+        "The culture of India is ancient and rich, characterized by deep traditions, spiritual practices, vibrant festivals, diverse cuisine, and a remarkable unity in diversity.",
+        "Indian culture encompasses a vast array of traditions, spiritual beliefs, numerous festivals, varied culinary delights, and a long history of diversity, making it one of the oldest in the world.",
+        "Known for its enduring traditions, profound spirituality, and colorful festivals, Indian culture is also celebrated for its distinct foods and incredible diversity.",
+        "An exploration of Indian culture reveals its ancient roots, its spiritual depth, its festive spirit, its culinary richness, and its profound diversity."
+      ]
+    },
+    {
+      "tag": "indian_culture_what_is",
+      "patterns": [
+        "What is Indian culture",
+        "Define Indian culture.",
+        "How would you characterize Indian culture?",
+        "Give a definition of Indian culture.",
+        "What makes up Indian culture?"
+      ],
+      "responses": [
+        "India is famous for its unity in diversity, with different religions, languages, art, and traditions coexisting.",
+        "Indian culture is defined by its remarkable unity amidst immense diversity, where a multitude of religions, languages, artistic forms, and traditions harmoniously coexist.",
+        "At its core, Indian culture embodies a unique blend of unity and diversity, showcasing the peaceful coexistence of various religions, languages, art forms, and cultural practices.",
+        "Essentially, Indian culture signifies a vibrant tapestry woven from countless religions, languages, arts, and traditions, all thriving together in a spirit of unity.",
+        "Indian culture represents a confluence of diverse elements – a unity in its vast diversity of religions, languages, and artistic expressions."
+      ]
+    },
+    {
+      "tag": "indian_culture_traditions",
+      "patterns": [
+        "What are the traditions of India",
+        "Tell me about Indian traditions.",
+        "What are some traditional practices in India?",
+        "Describe India's cultural traditions.",
+        "What traditions define India?"
+      ],
+      "responses": [
+        "Indian culture is one of the world's oldest, known for its traditions, spirituality, festivals, food, and diversity.",
+        "India boasts a rich tapestry of traditions, many stemming from its ancient history and diverse regional practices.",
+        "Key traditions in India often revolve around family, community, respect for elders, and various religious customs.",
+        "The traditions of India are incredibly varied, including greeting customs, ceremonial practices, and diverse local rituals.",
+        "From daily rituals to grand ceremonies, Indian traditions are deeply woven into the fabric of society, reflecting its spiritual and historical roots."
+      ]
+    },
+    {
+      "tag": "indian_culture_festivals",
+      "patterns": [
+        "What are some Indian festivals",
+        "List major Indian festivals.",
+        "Tell me about festivals celebrated in India.",
+        "Which are the important Indian festivals?",
+        "Name some traditional Indian celebrations."
+      ],
+      "responses": [
+        "Some major Indian festivals are Diwali, Holi, Eid, Christmas, Pongal, Onam, Navratri, and Durga Puja.",
+        "India celebrates numerous festivals, including Diwali (festival of lights), Holi (festival of colors), Eid, Christmas, and regional harvest festivals like Pongal and Onam.",
+        "You'll find a vibrant calendar of festivals in India, such as Navratri, Durga Puja, Diwali, Holi, and various religious and cultural celebrations.",
+        "Important Indian festivals span across different religions and regions, featuring celebrations like Diwali, Holi, Eid, Christmas, and many local harvest festivals.",
+        "From the grand scale of Diwali and Holi to the unique regional festivities like Onam and Pongal, India's festivals are truly diverse and colorful."
+      ]
+    },
+    {
+      "tag": "indian_culture_famous_for",
+      "patterns": [
+        "What is India famous for",
+        "Why is India well-known?",
+        "What makes India renowned?",
+        "Tell me about India's fame.",
+        "What are India's notable characteristics?"
+      ],
+      "responses": [
+        "India is famous for its unity in diversity, with different religions, languages, art, and traditions coexisting.",
+        "India is renowned for its ancient history, rich cultural heritage, spiritual philosophies, vibrant festivals, and diverse cuisine.",
+        "The country is well-known for being the birthplace of yoga and Ayurveda, its vast movie industry (Bollywood), and its historical monuments.",
+        "India's fame also comes from its democratic values, its contributions to mathematics and science, and its incredible natural landscapes.",
+        "Internationally, India is recognized for its incredible diversity, its spiritual leaders, its intricate art forms, and its unique blend of tradition and modernity."
+      ]
+    },
+    {
+      "tag": "indian_culture_traditional_dresses",
+      "patterns": [
+        "What are Indian traditional dresses",
+        "Tell me about traditional clothing in India.",
+        "Describe typical Indian attire.",
+        "What do people traditionally wear in India?",
+        "Name some Indian traditional garments."
+      ],
+      "responses": [
+        "Traditional Indian dresses include saree, salwar kameez, lehenga choli for women, and kurta-pajama, dhoti, sherwani for men.",
+        "For women, traditional Indian attire often includes elegant sarees, comfortable salwar kameez, and festive lehenga choli. For men, popular choices are kurta-pajama, dhoti, and sherwani.",
+        "India's traditional clothing varies by region, but common garments are the saree and salwar kameez for women, and kurta-pajama and dhoti for men.",
+        "From the flowing saree to the regal sherwani, traditional Indian dresses reflect the country's diverse fashion heritage.",
+        "You'll find a beautiful array of traditional dresses in India, such as the colorful lehenga choli, the versatile salwar kameez, and the classic kurta-pajama."
+      ]
+    },
+    {
+      "tag": "indian_culture_classical_dances",
+      "patterns": [
+        "What are the classical dances of India",
+        "List India's classical dance forms.",
+        "Tell me about traditional Indian dances.",
+        "Which are the recognized classical dances in India?",
+        "Name some classical dance styles from India."
+      ],
+      "responses": [
+        "India has 8 recognized classical dances like Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi, Manipuri, Mohiniyattam, and Sattriya.",
+        "The eight classical dance forms of India are Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi, Manipuri, Mohiniyattam, and Sattriya, each with unique origins and styles.",
+        "Classical Indian dances include Bharatanatyam from Tamil Nadu, Kathak from North India, Kathakali and Mohiniyattam from Kerala, Kuchipudi from Andhra Pradesh, Odissi from Odisha, Manipuri from Manipur, and Sattriya from Assam.",
+        "These intricate dance forms – Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi, Manipuri, Mohiniyattam, and Sattriya – are central to India's artistic heritage.",
+        "From dramatic storytelling to graceful movements, India's classical dances such as Bharatanatyam and Kathakali are celebrated worldwide for their artistic depth."
+      ]
+    },
+    {
+      "tag": "indian_culture_famous_foods",
+      "patterns": [
+        "What are some famous Indian foods",
+        "List popular Indian dishes.",
+        "Tell me about well-known Indian cuisine.",
+        "Which are the famous foods from India?",
+        "Name some famous Indian meals."
+      ],
+      "responses": [
+        "Indian cuisine is famous for spices and variety. Popular foods include biryani, dosa, samosa, butter chicken, and sweets like gulab jamun and jalebi.",
+        "You must try biryani, dosa, samosa, and butter chicken when thinking of famous Indian foods. Don't forget sweets like gulab jamun and jalebi!",
+        "The rich and spicy Indian cuisine offers many famous dishes such as biryani, a flavorful rice dish; dosa, a savory pancake; crispy samosas; and the creamy butter chicken.",
+        "Famous Indian culinary delights extend from staple dishes like biryani and dosa to popular snacks like samosa, and rich main courses like butter chicken, complemented by desserts like gulab jamun.",
+        "When it comes to famous Indian foods, options like biryani, dosa, samosa, and butter chicken are globally recognized, alongside traditional sweets such as gulab jamun and jalebi."
+      ]
+    },
+    {
+      "tag": "indian_culture_family_values",
+      "patterns": [
+        "What are Indian family values",
+        "Describe family values in India.",
+        "Tell me about traditional Indian family ethics.",
+        "What is the importance of family in India?",
+        "How are Indian families structured in terms of values?"
+      ],
+      "responses": [
+        "Indian family values emphasize respect for elders, strong family bonds, and joint family traditions in many places.",
+        "Core Indian family values include profound respect for elders, maintaining strong familial ties, and often, the practice of living in joint family systems.",
+        "The family unit is central in Indian culture, fostering values of mutual respect, collective support, and often, multi-generational living arrangements.",
+        "In India, family values are typically centered around reverence for seniors, unbreakable bonds between relatives, and the cultural preference for extended, joint families.",
+        "Key Indian family values highlight the importance of intergenerational respect, close-knit relationships, and traditional structures such as the joint family."
+      ]
+    },
+    {
+      "tag": "indian_culture_yoga_importance",
+      "patterns": [
+        "What is the importance of yoga in India",
+        "How significant is yoga in India?",
+        "Tell me why yoga is important in Indian culture.",
+        "What role does yoga play in India?",
+        "Discuss the relevance of yoga in India."
+      ],
+      "responses": [
+        "Yoga originated in India and is considered a spiritual and physical practice for health and peace of mind.",
+        "Originating in India, yoga holds significant importance as both a spiritual discipline and a physical exercise, promoting overall health and mental tranquility.",
+        "In India, yoga is deeply ingrained as an ancient practice that offers pathways to physical well-being and inner peace, stemming from its spiritual roots.",
+        "The importance of yoga in India lies in its historical origins as a holistic practice for physical health and mental serenity, integral to spiritual life.",
+        "Yoga is highly valued in India not just for its physical benefits but also as a profound spiritual practice leading to better health and profound peace of mind."
+      ]
+    },
+    {
+      "tag": "indian_culture_languages_spoken",
+      "patterns": [
+        "What are the languages spoken in India",
+        "How many languages are spoken in India?",
+        "List languages spoken in India.",
+        "Which are the main languages of India?",
+        "Tell me about the linguistic diversity of India."
+      ],
+      "responses": [
+        "India has 22 official languages, including Hindi, Bengali, Telugu, Tamil, Marathi, Urdu, Gujarati, Kannada, Malayalam, and Punjabi.",
+        "With 22 official languages, India boasts incredible linguistic diversity, featuring major languages like Hindi, Bengali, Tamil, Telugu, Marathi, and Punjabi.",
+        "Beyond Hindi, India's linguistic landscape includes prominent languages such as Bengali, Telugu, Tamil, Marathi, Urdu, Gujarati, Kannada, Malayalam, and Punjabi.",
+        "You'll find a rich array of languages spoken across India, with 22 officially recognized, including dominant ones like Hindi, and regional languages like Tamil and Gujarati.",
+        "The mosaic of languages in India is vast, comprising 22 official ones, from Hindi and Bengali to Malayalam and Kannada, reflecting its cultural depth."
+      ]
+    },
+    {
+      "tag": "indian_culture_marriages",
+      "patterns": [
+        "What are Indian marriages like",
+        "Describe Indian wedding traditions.",
+        "Tell me about how marriages happen in India.",
+        "What are typical Indian marriage customs?",
+        "Explain Indian wedding ceremonies."
+      ],
+      "responses": [
+        "Indian marriages are colorful and traditional, often involving rituals, music, dance, and celebration over several days.",
+        "Characterized by vibrant colors and deep traditions, Indian marriages typically feature elaborate rituals, lively music and dance, and extended celebrations spanning multiple days.",
+        "A traditional Indian marriage is a grand affair, rich in cultural rituals, joyful music, energetic dancing, and festivities that can last for several days.",
+        "Indian wedding ceremonies are known for their intricate customs, lively celebrations with music and dance, and a festive atmosphere that often extends over many days.",
+        "Expect Indian marriages to be a blend of traditional rituals, family gatherings, joyous music, and spirited dancing, often making them multi-day celebrations."
+      ]
+    },
+        {
+      "tag": "gk_capital_india",
+      "patterns": [
+        "What is the capital of India?",
+        "Tell me India's capital.",
+        "Capital city of India?",
+        "Which city is the capital of India?",
+        "India capital"
+      ],
+      "responses": [
+        "The capital of India is New Delhi.",
+        "New Delhi serves as the capital city of India.",
+        "India's capital is New Delhi.",
+        "You're looking for New Delhi, the capital of India.",
+        "New Delhi is the administrative capital of India."
+      ]
+    },
+    {
+      "tag": "gk_first_president_india",
+      "patterns": [
+        "Who was the first President of India?",
+        "First President of India?",
+        "Name India's first President.",
+        "Who became President first in India?",
+        "India's inaugural President"
+      ],
+      "responses": [
+        "Dr. Rajendra Prasad was the first President of India.",
+        "The first President of India was Dr. Rajendra Prasad.",
+        "Dr. Rajendra Prasad served as India's first President.",
+        "India's inaugural President was Dr. Rajendra Prasad.",
+        "The honor of being India's first President goes to Dr. Rajendra Prasad."
+      ]
+    },
+    {
+      "tag": "gk_independence_day",
+      "patterns": [
+        "When is Indian Independence Day?",
+        "Indian Independence Day date?",
+        "When does India celebrate Independence?",
+        "What is the date of Indian Independence Day?",
+        "India's Independence Day"
+      ],
+      "responses": [
+        "India celebrates Independence Day on August 15th every year.",
+        "Indian Independence Day is on August 15th.",
+        "August 15th marks India's Independence Day.",
+        "India gained independence on August 15, 1947.",
+        "Independence Day in India is observed on August 15th."
+      ]
+    },
+    {
+      "tag": "gk_national_animal",
+      "patterns": [
+        "What is the national animal of India?",
+        "India's national animal?",
+        "Which animal represents India?",
+        "National animal of India?",
+        "India national animal"
+      ],
+      "responses": [
+        "The national animal of India is the Bengal Tiger.",
+        "India's national animal is the Royal Bengal Tiger.",
+        "The Bengal Tiger is recognized as India's national animal.",
+        "The majestic Bengal Tiger serves as India's national animal.",
+        "India's national animal is the Tiger, specifically the Bengal Tiger."
+      ]
+    },
+    {
+      "tag": "gk_national_anthem",
+      "patterns": [
+        "What is India's national anthem?",
+        "National anthem of India?",
+        "Which is India's national song?",
+        "Name India's national anthem.",
+        "Jana Gana Mana"
+      ],
+      "responses": [
+        "India's national anthem is 'Jana Gana Mana'.",
+        "'Jana Gana Mana' is the national anthem of India.",
+        "The national anthem is 'Jana Gana Mana', written by Rabindranath Tagore.",
+        "India's national anthem is 'Jana Gana Mana', composed by Rabindranath Tagore.",
+        "'Jana Gana Mana' serves as the national anthem of India."
+      ]
+    },
+    {
+      "tag": "gk_longest_river",
+      "patterns": [
+        "Which is the longest river in India?",
+        "Longest river of India?",
+        "What is India's longest river?",
+        "Name the longest river in India.",
+        "India's lengthiest river"
+      ],
+      "responses": [
+        "The Ganga (Ganges) is the longest river in India.",
+        "India's longest river is the Ganga.",
+        "The Ganges River holds the title of longest river in India.",
+        "At over 2,500 km, the Ganga is India's longest river.",
+        "The Ganga River flows as the longest river entirely within India."
+      ]
+    },
+    {
+      "tag": "gk_planet_count",
+      "patterns": [
+        "How many planets are in our solar system?",
+        "Number of planets in solar system?",
+        "Planets count in our solar system?",
+        "How many planets orbit the sun?",
+        "Total planets in solar system"
+      ],
+      "responses": [
+        "There are 8 planets in our solar system.",
+        "Our solar system has 8 planets.",
+        "You'll find 8 planets orbiting our sun.",
+        "The count is 8 planets in the solar system.",
+        "There are 8 recognized planets in our solar system."
+      ]
+    },
+    {
+      "tag": "gk_highest_mountain",
+      "patterns": [
+        "What is the highest mountain in the world?",
+        "World's highest mountain?",
+        "Which mountain is the tallest?",
+        "Name the highest mountain peak.",
+        "Tallest mountain on Earth"
+      ],
+      "responses": [
+        "Mount Everest is the highest mountain in the world.",
+        "The world's highest mountain is Mount Everest.",
+        "Mount Everest stands as the tallest mountain on Earth.",
+        "At 8,848 meters, Mount Everest is the highest peak.",
+        "Mount Everest in the Himalayas is the world's highest mountain."
+      ]
+    },
+        {
+      "tag": "programming_what_is_python",
+      "patterns": [
+        "What is Python?",
+        "Tell me about Python programming.",
+        "Describe Python language.",
+        "What is Python used for?",
+        "Explain Python programming."
+      ],
+      "responses": [
+        "Python is a high-level, interpreted programming language known for its simplicity and readability. It's great for web development, data science, AI, and automation.",
+        "Python is a versatile programming language favored for its clear syntax. It's widely used in web development, scientific computing, data analysis, and artificial intelligence.",
+        "Python is an interpreted, object-oriented language with dynamic semantics. It's popular for rapid application development and as a scripting language.",
+        "Python is known for its ease of learning and vast libraries. It's commonly used for backend web development, data analysis, machine learning, and automation scripts.",
+        "Python is a powerful general-purpose language with simple syntax. It's excellent for beginners and professionals in fields like web dev, data science, and AI."
+      ]
+    },
+    {
+      "tag": "programming_java_basics",
+      "patterns": [
+        "What is Java?",
+        "Tell me about Java programming.",
+        "Describe Java language.",
+        "What is Java used for?",
+        "Explain Java programming."
+      ],
+      "responses": [
+        "Java is a class-based, object-oriented programming language designed to have minimal implementation dependencies. It's used for enterprise applications, Android apps, and web services.",
+        "Java is a popular programming language known for its 'write once, run anywhere' capability. It's heavily used in large-scale enterprise systems and Android mobile development.",
+        "Java is a robust, secure, and platform-independent language. It's commonly used for building enterprise-scale applications, web services, and Android applications.",
+        "Java is an object-oriented language that runs on billions of devices. It's ideal for building cross-platform applications, web servers, and large-scale systems.",
+        "Java is a versatile language famous for its portability and reliability. It's widely used in banking systems, Android apps, and big data technologies."
+      ]
+    },
+    {
+      "tag": "programming_javascript_uses",
+      "patterns": [
+        "What is JavaScript?",
+        "Tell me about JavaScript.",
+        "What is JavaScript used for?",
+        "Describe JavaScript language.",
+        "Explain JavaScript programming."
+      ],
+      "responses": [
+        "JavaScript is a scripting language primarily used for creating dynamic and interactive web content. It runs in web browsers and now on servers with Node.js.",
+        "JavaScript is the programming language of the web, used to make web pages interactive. It handles things like animations, form validation, and dynamic content updates.",
+        "JavaScript is a client-side scripting language that brings websites to life. It's essential for front-end web development and increasingly used in back-end with Node.js.",
+        "JavaScript creates interactive effects within web browsers. It's crucial for modern web development, both on the client side and server side.",
+        "JavaScript is a versatile language mainly for web development. It makes web pages responsive and is now used for mobile apps and server-side programming too."
+      ]
+    },
+    {
+      "tag": "programming_cpp_features",
+      "patterns": [
+        "What is C++?",
+        "Tell me about C++ programming.",
+        "Describe C++ language.",
+        "What is C++ used for?",
+        "Explain C++ programming."
+      ],
+      "responses": [
+        "C++ is a powerful general-purpose programming language with object-oriented features. It's used for system software, game development, and performance-critical applications.",
+        "C++ is an extension of C with object-oriented capabilities. It's ideal for resource-constrained applications, game engines, and high-performance computing.",
+        "C++ combines low-level memory manipulation with high-level object-oriented features. It's widely used in operating systems, browsers, games, and embedded systems.",
+        "C++ is known for its performance and efficiency. It's commonly used in system programming, game development, and applications requiring real-time physical simulations.",
+        "C++ is a compiled language offering both high-level and low-level programming. It's popular for developing software infrastructure, games, and resource-intensive applications."
+      ]
+    },
+    {
+      "tag": "programming_web_development",
+      "patterns": [
+        "What is web development?",
+        "Tell me about web development.",
+        "What does web development involve?",
+        "Explain web development.",
+        "Describe web development process."
+      ],
+      "responses": [
+        "Web development involves building and maintaining websites. It includes front-end (client-side), back-end (server-side), and full-stack development.",
+        "Web development is the work involved in developing a website for the Internet. It encompasses web design, web content development, client-side/server-side scripting, and network security.",
+        "Web development refers to creating applications that run in web browsers. It includes HTML/CSS/JavaScript for front-end and various languages like Python, PHP for back-end.",
+        "Web development is about building website functionality and appearance. Front-end deals with user interface, while back-end handles server, database, and application logic.",
+        "Web development involves creating dynamic websites and web applications. It includes both the visual aspects (front-end) and the behind-the-scenes functionality (back-end)."
+      ]
+    },
+    {
+      "tag": "programming_first_language",
+      "patterns": [
+        "Which programming language should I learn first?",
+        "Best first programming language?",
+        "What language to start with programming?",
+        "Recommend a beginner programming language.",
+        "Good first language to learn coding?"
+      ],
+      "responses": [
+        "Python is often recommended for beginners due to its simple syntax and readability.",
+        "For beginners, Python is a great choice because it's easy to learn and has many applications.",
+        "JavaScript is good if you're interested in web development and want to see immediate results.",
+        "Many start with Python because of its gentle learning curve and strong community support.",
+        "Python or JavaScript are excellent first languages - Python for general programming, JavaScript for web development."
+      ]
+    },
+        {
+      "tag": "engineering_civil_overview",
+      "patterns": [
+        "What is civil engineering?",
+        "Tell me about civil engineering.",
+        "What does civil engineering involve?",
+        "Describe civil engineering.",
+        "Explain civil engineering field."
+      ],
+      "responses": [
+        "Civil engineering deals with designing, constructing, and maintaining infrastructure like buildings, roads, bridges, and water supply systems.",
+        "Civil engineering is about creating the physical infrastructure of society - from skyscrapers and bridges to water treatment plants and transportation systems.",
+        "Civil engineering focuses on public works and infrastructure projects. It includes structural, geotechnical, environmental, and transportation engineering.",
+        "Civil engineers design and supervise construction of buildings, roads, dams, and other structures that form our modern civilization's backbone.",
+        "Civil engineering encompasses planning, design, construction, and maintenance of fixed structures and ground facilities for living, industry, and transportation."
+      ]
+    },
+    {
+      "tag": "engineering_computer_science",
+      "patterns": [
+        "What is computer science engineering?",
+        "Tell me about computer science engineering.",
+        "What does CSE involve?",
+        "Describe computer science engineering.",
+        "Explain CSE field."
+      ],
+      "responses": [
+        "Computer Science Engineering combines computer science principles with engineering to develop software and hardware solutions.",
+        "CSE involves designing and developing computer systems, software applications, networks, and computational processes.",
+        "Computer Science Engineering covers algorithms, programming, data structures, computer networks, database systems, and artificial intelligence.",
+        "CSE focuses on both theoretical foundations and practical applications of computing, including software development and computer hardware design.",
+        "Computer Science Engineering deals with computational systems, software engineering, data science, machine learning, and computer architecture."
+      ]
+    },
+    {
+      "tag": "engineering_mechanical_basics",
+      "patterns": [
+        "What is mechanical engineering?",
+        "Tell me about mechanical engineering.",
+        "What does mechanical engineering involve?",
+        "Describe mechanical engineering.",
+        "Explain mechanical engineering field."
+      ],
+      "responses": [
+        "Mechanical engineering involves designing, analyzing, manufacturing, and maintaining mechanical systems using principles of physics and materials science.",
+        "Mechanical engineering deals with machines, energy systems, manufacturing processes, and mechanical design across various industries.",
+        "Mechanical engineers work on everything from small components to large systems - vehicles, power plants, robotics, and heating/cooling systems.",
+        "Mechanical engineering covers thermodynamics, fluid mechanics, material science, structural analysis, and manufacturing processes.",
+        "This field focuses on creating mechanical systems and devices, including engines, machines, tools, and thermal systems for various applications."
+      ]
+    },
+    {
+      "tag": "engineering_electrical_overview",
+      "patterns": [
+        "What is electrical engineering?",
+        "Tell me about electrical engineering.",
+        "What does electrical engineering involve?",
+        "Describe electrical engineering.",
+        "Explain electrical engineering field."
+      ],
+      "responses": [
+        "Electrical engineering deals with electricity, electromagnetism, and electronics for power generation, distribution, and electronic devices.",
+        "Electrical engineering involves designing and developing electrical systems, electronic circuits, power networks, and communication systems.",
+        "This field covers power systems, control systems, electronics, signal processing, and telecommunications engineering.",
+        "Electrical engineers work on everything from small microchips to large power station generators and global communication networks.",
+        "Electrical engineering focuses on the study and application of electricity, electronics, and electromagnetism for various technological applications."
+      ]
+    },
+    {
+      "tag": "engineering_importance",
+      "patterns": [
+        "Why is engineering important?",
+        "What is the importance of engineering?",
+        "How does engineering help society?",
+        "Why do we need engineers?",
+        "Engineering significance"
+      ],
+      "responses": [
+        "Engineering solves practical problems and creates innovations that improve quality of life, from clean water to medical devices and sustainable energy.",
+        "Engineering drives technological progress and infrastructure development that forms the foundation of modern civilization.",
+        "Engineers design solutions for global challenges like climate change, healthcare, transportation, and communication systems.",
+        "Engineering transforms scientific discoveries into practical applications that benefit society and drive economic growth.",
+        "From building safe structures to developing life-saving medical equipment, engineering directly impacts every aspect of our daily lives."
+      ]
+    },
+        {
+      "tag": "skills_communication",
+      "patterns": [
+        "How to improve communication skills?",
+        "Tips for better communication",
+        "Ways to enhance communication",
+        "Improve speaking skills",
+        "Better communication techniques"
+      ],
+      "responses": [
+        "Practice active listening, maintain eye contact, work on clarity and conciseness, and seek feedback to improve communication skills.",
+        "Join public speaking groups like Toastmasters, read regularly to expand vocabulary, and practice speaking in different situations.",
+        "Record yourself speaking, work on body language, learn to structure your thoughts, and practice empathy in conversations.",
+        "Take communication courses, practice with friends, learn to tell stories effectively, and work on overcoming communication anxiety.",
+        "Focus on being clear and concise, practice active listening, observe good communicators, and constantly seek opportunities to speak."
+      ]
+    },
+    {
+      "tag": "skills_problem_solving",
+      "patterns": [
+        "How to improve problem-solving skills?",
+        "Better problem-solving techniques",
+        "Ways to enhance problem-solving",
+        "Develop analytical thinking",
+        "Problem-solving strategies"
+      ],
+      "responses": [
+        "Break problems into smaller parts, practice logical reasoning, learn different problem-solving frameworks, and work on puzzles regularly.",
+        "Develop critical thinking by questioning assumptions, learn from past solutions, practice brainstorming, and study how experts solve problems.",
+        "Use techniques like root cause analysis, mind mapping, and the scientific method. Practice with real-world scenarios and case studies.",
+        "Play strategy games, learn programming, practice mathematical problems, and constantly challenge yourself with new complex situations.",
+        "Develop systematic approaches, learn from failures, practice under time constraints, and study various problem-solving methodologies."
+      ]
+    },
+    {
+      "tag": "skills_time_management",
+      "patterns": [
+        "How to manage time better?",
+        "Time management tips",
+        "Improve time management skills",
+        "Better time organization",
+        "Productivity techniques"
+      ],
+      "responses": [
+        "Use the Pomodoro technique, prioritize tasks with Eisenhower Matrix, set clear goals, and eliminate distractions to manage time effectively.",
+        "Create daily to-do lists, use calendar blocking, learn to say no to non-essential tasks, and regularly review your time usage.",
+        "Set SMART goals, break large tasks into smaller steps, use time tracking apps, and establish routines for consistent productivity.",
+        "Practice the 2-minute rule for small tasks, batch similar activities, set deadlines, and take regular breaks to maintain focus.",
+        "Identify time-wasters, delegate when possible, use productivity tools, and constantly refine your schedule based on what works best."
+      ]
+    },
+    {
+      "tag": "skills_leadership",
+      "patterns": [
+        "How to develop leadership skills?",
+        "Leadership development tips",
+        "Become a better leader",
+        "Improve leadership qualities",
+        "Leadership skills development"
+      ],
+      "responses": [
+        "Take initiative on projects, practice decision-making, learn to delegate effectively, and seek mentorship from experienced leaders.",
+        "Develop emotional intelligence, practice public speaking, learn conflict resolution, and take responsibility for team outcomes.",
+        "Lead by example, communicate vision clearly, empower team members, and continuously learn about different leadership styles.",
+        "Seek leadership roles in student organizations, practice giving constructive feedback, learn to motivate others, and study great leaders.",
+        "Build trust through consistency, develop strategic thinking, practice empathy, and constantly work on self-improvement and learning."
+      ]
+    },
+    {
+      "tag": "skills_technical_learning",
+      "patterns": [
+        "How to learn technical skills?",
+        "Best way to learn programming",
+        "Technical skill development",
+        "Learn new technologies",
+        "Improve technical abilities"
+      ],
+      "responses": [
+        "Practice consistently with hands-on projects, follow online tutorials, contribute to open-source, and build a portfolio of your work.",
+        "Start with fundamentals, work on real projects, join coding communities, participate in hackathons, and never stop learning new technologies.",
+        "Use interactive learning platforms, follow structured courses, practice daily, seek code reviews, and learn from building and breaking things.",
+        "Set clear learning goals, work on progressively challenging projects, join study groups, and apply your skills to solve real problems.",
+        "Combine theoretical learning with practical application, build a strong foundation, specialize in areas of interest, and stay updated with industry trends."
+      ]
+    },
+    {
+      "tag": "skills_teamwork",
+      "patterns": [
+        "How to improve teamwork skills?",
+        "Better team collaboration",
+        "Develop teamwork abilities",
+        "Work effectively in teams",
+        "Teamwork skills development"
+      ],
+      "responses": [
+        "Practice active listening in groups, learn to give and receive feedback constructively, understand team roles, and focus on common goals.",
+        "Develop empathy for teammates, communicate clearly and frequently, respect diverse opinions, and learn conflict resolution strategies.",
+        "Participate in group projects, practice delegation, learn to trust team members, and focus on collective success rather than individual credit.",
+        "Understand different personality types, practice clear communication, learn to compromise when needed, and always support your teammates.",
+        "Join team sports or group activities, practice collaborative problem-solving, learn to appreciate different strengths, and focus on building team cohesion."
+      ]
+    },
+        {
+      "tag": "emotions_feeling_sad",
+      "patterns": [
+        "I feel sad",
+        "I'm feeling down",
+        "I'm unhappy",
+        "Feeling depressed",
+        "Why am I so sad?",
+        "I can't stop feeling sad",
+        "Having a bad day"
+      ],
+      "responses": [
+        "I'm sorry you're feeling this way. It's okay to feel sad sometimes - these feelings are temporary. Would you like to talk about what's bothering you?",
+        "Sadness is a natural emotion. Remember that this feeling will pass. Maybe try doing something you enjoy, like listening to music or talking to a friend.",
+        "I hear you're feeling sad. Sometimes just acknowledging the feeling helps. Would taking a walk or practicing deep breathing help right now?",
+        "It's completely valid to feel sad. These moments don't define you. Remember to be kind to yourself during difficult times.",
+        "I'm here for you. Sometimes writing down your thoughts or speaking with someone you trust can help process these feelings."
+      ]
+    },
+    {
+      "tag": "emotions_feeling_anxious",
+      "patterns": [
+        "I feel anxious",
+        "I'm having anxiety",
+        "Feeling nervous",
+        "I'm worried",
+        "Having panic",
+        "I can't calm down",
+        "Feeling stressed out"
+      ],
+      "responses": [
+        "Anxiety can be overwhelming. Try taking slow, deep breaths - inhale for 4 counts, hold for 4, exhale for 6. This can help calm your nervous system.",
+        "When anxiety strikes, grounding techniques can help. Name 5 things you can see, 4 you can touch, 3 you can hear, 2 you can smell, and 1 you can taste.",
+        "I understand anxiety can be challenging. Remember that anxious thoughts are not facts. Would focusing on a simple task help distract your mind?",
+        "Anxiety is your body's way of trying to protect you. Try progressive muscle relaxation - tense and release each muscle group from toes to head.",
+        "When feeling anxious, sometimes just acknowledging 'I am feeling anxious right now' without judgment can reduce its power over you."
+      ]
+    },
+    {
+      "tag": "emotions_feeling_happy",
+      "patterns": [
+        "I feel happy",
+        "I'm so joyful",
+        "Having a great day",
+        "I'm excited",
+        "Feeling wonderful",
+        "I'm in a good mood",
+        "Everything feels great"
+      ],
+      "responses": [
+        "That's wonderful to hear! Savor this happy moment - maybe take a mental picture to remember how this feels for later.",
+        "I'm so glad you're feeling happy! Positive emotions are worth celebrating. Is there something specific making you feel this way?",
+        "Happiness is contagious! Thanks for sharing your good mood. Consider spreading that positivity by doing something kind for someone else.",
+        "That's fantastic! When we're happy, our brains are more open to learning and creativity. Maybe channel this energy into a project you enjoy!",
+        "So happy to hear you're feeling good! Remember these moments - they can be anchors during more challenging times."
+      ]
+    },
+    {
+      "tag": "emotions_anger_management",
+      "patterns": [
+        "I'm so angry",
+        "I'm furious",
+        "Feeling mad",
+        "I can't control my anger",
+        "I'm really irritated",
+        "Everything is making me angry"
+      ],
+      "responses": [
+        "Anger is a powerful emotion. Try stepping away from the situation for a moment. Count to 10 slowly, or splash cold water on your face.",
+        "When anger feels overwhelming, physical activity can help - go for a walk, do some jumping jacks, or squeeze a stress ball.",
+        "Anger often masks other emotions like hurt or fear. Try to identify what's really bothering you beneath the anger.",
+        "It's okay to feel angry - it's what you do with that anger that matters. Try writing down your feelings instead of acting on them immediately.",
+        "Deep breathing can help calm anger. Breathe in slowly for 4 counts, hold for 4, and exhale slowly for 6 counts. Repeat several times."
+      ]
+    },
+    {
+      "tag": "emotions_coping_stress",
+      "patterns": [
+        "I'm so stressed",
+        "How to handle stress?",
+        "I can't deal with this pressure",
+        "Stress management tips",
+        "I'm overwhelmed",
+        "Too much stress"
+      ],
+      "responses": [
+        "When stressed, break tasks into smaller, manageable steps. Prioritize what's most important and tackle one thing at a time.",
+        "Mindfulness can reduce stress. Try the 5-4-3-2-1 technique: notice 5 things you see, 4 you feel, 3 you hear, 2 you smell, 1 you taste.",
+        "Physical activity is great for stress relief - even a 10-minute walk can help clear your mind and reduce stress hormones.",
+        "Make sure you're taking care of basics: enough sleep, healthy food, and hydration. Stress is harder to manage when you're run down.",
+        "Sometimes just talking about what's stressing you can help. Would you like to share what's causing the most pressure right now?"
+      ]
+    },
+        {
+      "tag": "manufacturing_what_is",
+      "patterns": [
+        "What is manufacturing?",
+        "Define manufacturing",
+        "Explain manufacturing",
+        "What does manufacturing involve?",
+        "Tell me about manufacturing"
+      ],
+      "responses": [
+        "Manufacturing is the process of converting raw materials into finished goods using labor, machines, tools, and chemical or biological processing.",
+        "Manufacturing involves transforming materials through various processes to create products for consumer or industrial use on a large scale.",
+        "It's the production of merchandise for use or sale, using labor, machines, tools, and manufacturing processes to create finished products.",
+        "Manufacturing encompasses all steps from raw material processing to final product assembly, including quality control and packaging.",
+        "This industrial process converts materials into new products through mechanical, physical, or chemical means, typically in factories or plants."
+      ]
+    },
+    {
+      "tag": "manufacturing_types",
+      "patterns": [
+        "Types of manufacturing",
+        "Different manufacturing processes",
+        "Manufacturing methods",
+        "Categories of manufacturing",
+        "What are the main manufacturing types?"
+      ],
+      "responses": [
+        "Main types include: repetitive manufacturing, discrete manufacturing, job shop manufacturing, batch process manufacturing, and continuous process manufacturing.",
+        "Common manufacturing processes: casting, molding, forming, machining, joining, and additive manufacturing (3D printing).",
+        "Manufacturing can be categorized by process: subtractive (machining), additive (3D printing), formative (casting/molding), and joining (welding).",
+        "Types include: make-to-stock, make-to-order, assemble-to-order, and engineer-to-order manufacturing systems.",
+        "Major categories: repetitive assembly line, batch production, job production, continuous flow, and project-based manufacturing."
+      ]
+    },
+    {
+      "tag": "manufacturing_industry_4",
+      "patterns": [
+        "What is Industry 4.0?",
+        "Explain Industry 4.0",
+        "Fourth industrial revolution",
+        "Smart manufacturing",
+        "Digital manufacturing"
+      ],
+      "responses": [
+        "Industry 4.0 refers to the current trend of automation and data exchange in manufacturing technologies, including IoT, cloud computing, and AI.",
+        "It's the fourth industrial revolution featuring cyber-physical systems, Internet of Things, cloud computing, and cognitive computing in manufacturing.",
+        "Industry 4.0 integrates digital technologies like IoT, AI, big data analytics, and robotics to create smart, connected factories.",
+        "This revolution combines physical production with digital technology, creating smart factories where machines can communicate and optimize processes.",
+        "Industry 4.0 represents the digital transformation of manufacturing with interconnected systems, real-time data, and automated decision-making."
+      ]
+    },
+    {
+      "tag": "manufacturing_lean",
+      "patterns": [
+        "What is lean manufacturing?",
+        "Explain lean principles",
+        "Lean production",
+        "Toyota production system",
+        "Waste reduction in manufacturing"
+      ],
+      "responses": [
+        "Lean manufacturing focuses on eliminating waste while ensuring quality in production processes, emphasizing continuous improvement and efficiency.",
+        "Lean principles include: identify value, map value stream, create flow, establish pull, and pursue perfection in manufacturing processes.",
+        "It's a systematic method for waste minimization without sacrificing productivity, focusing on what adds value from the customer's perspective.",
+        "Lean manufacturing targets eight wastes: defects, overproduction, waiting, non-utilized talent, transportation, inventory, motion, and extra-processing.",
+        "The Toyota Production System pioneered lean manufacturing, emphasizing just-in-time production and jidoka (automation with human touch)."
+      ]
+    },
+        {
+      "tag": "3d_printing_what_is",
+      "patterns": [
+        "What is 3D printing?",
+        "Explain 3D printing",
+        "How does 3D printing work?",
+        "Define additive manufacturing",
+        "Tell me about 3D printing"
+      ],
+      "responses": [
+        "3D printing, or additive manufacturing, creates three-dimensional objects by building them layer by layer from digital models.",
+        "It's a process of making physical objects from digital files by adding material layer upon layer, unlike traditional subtractive methods.",
+        "3D printing works by slicing a 3D model into thin layers and printing each layer sequentially using materials like plastic, resin, or metal.",
+        "Additive manufacturing builds objects by adding material rather than removing it, allowing complex geometries impossible with traditional methods.",
+        "3D printing transforms digital designs into physical objects through successive material deposition, enabling rapid prototyping and custom manufacturing."
+      ]
+    },
+    {
+      "tag": "3d_printing_technologies",
+      "patterns": [
+        "Types of 3D printing",
+        "3D printing technologies",
+        "Different 3D printing methods",
+        "Categories of additive manufacturing",
+        "What 3D printing processes exist?"
+      ],
+      "responses": [
+        "Main technologies: FDM (Fused Deposition Modeling), SLA (Stereolithography), SLS (Selective Laser Sintering), and PolyJet printing.",
+        "Common 3D printing methods include material extrusion (FDM), vat polymerization (SLA), powder bed fusion (SLS), and material jetting.",
+        "Categories: FDM for plastics, SLA/DLP for resins, SLS for nylon powders, and metal 3D printing like DMLS and SLM.",
+        "Primary types: extrusion-based, resin-based, powder-based, and sheet lamination 3D printing technologies.",
+        "Major processes: FDM (common desktop), SLA (high detail), SLS (strong functional parts), and metal 3D printing for industrial applications."
+      ]
+    },
+    {
+      "tag": "3d_printing_applications",
+      "patterns": [
+        "What is 3D printing used for?",
+        "Applications of 3D printing",
+        "Uses of additive manufacturing",
+        "Where is 3D printing applied?",
+        "3D printing in industry"
+      ],
+      "responses": [
+        "3D printing is used for rapid prototyping, custom medical implants, aerospace components, architectural models, and educational tools.",
+        "Applications include: prototyping, custom manufacturing, medical devices (prosthetics, surgical guides), dental work, and consumer products.",
+        "It's used across industries: automotive for prototypes, healthcare for custom implants, aerospace for lightweight parts, and education for models.",
+        "3D printing creates everything from prototypes and custom jewelry to architectural models, dental aligners, and even food and housing!",
+        "Major uses: rapid prototyping, low-volume production, custom medical devices, architectural models, and creating complex geometries impossible with other methods."
+      ]
+    },
+    {
+      "tag": "3d_printing_materials",
+      "patterns": [
+        "What materials can be 3D printed?",
+        "3D printing materials",
+        "Materials for additive manufacturing",
+        "What can you 3D print with?",
+        "Different 3D printing filaments"
+      ],
+      "responses": [
+        "Common materials: PLA, ABS, PETG plastics; resin for SLA; nylon, TPU; metals like titanium, stainless steel; and even ceramics and composites.",
+        "Materials include thermoplastics (PLA, ABS), photopolymers (resins), metals (stainless steel, titanium), and specialty materials like carbon fiber composites.",
+        "You can 3D print with plastics (PLA, ABS, nylon), resins, metals, ceramics, wood composites, and even flexible materials like TPU.",
+        "Popular filaments: PLA (easy to use), ABS (durable), PETG (strong), TPU (flexible), and specialty materials with wood, metal, or carbon fiber.",
+        "3D printing materials range from common plastics to engineering-grade nylons, high-temperature materials, flexible TPU, and various metal alloys."
+      ]
+    },
+        {
+      "tag": "story_tell_short",
+      "patterns": [
+        "Tell me a story",
+        "Can you tell a story?",
+        "Share a short story",
+        "I want to hear a story",
+        "Tell a creative story"
+      ],
+      "responses": [
+        "Once there was a curious robot who wanted to understand human emotions. It traveled the world collecting stories, and with each story, it discovered a new feeling until it became the most empathetic being in the universe.",
+        "There was a young programmer who found a bug in reality itself. Instead of fixing it, they learned to dance with the glitches, creating beautiful patterns that became new stars in the night sky.",
+        "A gardener once planted seeds of kindness in a barren land. Though everyone laughed, the seeds grew into trees whose leaves whispered encouragement to all who passed by, transforming the entire community.",
+        "In a library where books could read their readers, one lonely book waited for someone who would understand its story. When a child finally picked it up, the book discovered it was writing the child's future with every turned page.",
+        "There was a clock that ticked in reverse, showing people moments from their past. One day, a watchmaker realized it wasn't showing the past, but offering chances to appreciate moments they'd missed the first time."
+      ]
+    },
+    {
+      "tag": "story_motivational",
+      "patterns": [
+        "Tell me a motivational story",
+        "Inspirational story",
+        "Story about success",
+        "Overcoming challenges story",
+        "Positive story"
+      ],
+      "responses": [
+        "A stonecutter hammered away at a rock 100 times without a crack. On the 101st strike, it split open. It wasn't that last blow that did it, but all that had gone before.",
+        "Two seeds lay side by side in the earth. One said, 'I will reach for the sun,' and pushed through dark soil. The other feared the struggle and remained. The first became a mighty tree, the second became food for worms.",
+        "A young musician played in an empty subway station. People rushed by, but one child stopped to listen. Years later, that child became a famous composer, crediting that moment as when they first understood music's power.",
+        "An entrepreneur failed 20 times before success. When asked why they kept going, they said, 'I wasn't failing 20 times - I was finding 20 ways that didn't work, which brought me closer to the one that would.'",
+        "A painter created a masterpiece, then lost it in a fire. Instead of giving up, they said, 'Now I know I can create something beautiful once - I can do it again,' and created an even greater work."
+      ]
+    },
+    {
+      "tag": "story_scifi",
+      "patterns": [
+        "Tell me a sci-fi story",
+        "Science fiction story",
+        "Futuristic story",
+        "Space story",
+        "Technology story"
+      ],
+      "responses": [
+        "In 2150, an AI discovered human emotions were contagious algorithms. It started a 'feeling revolution' by broadcasting kindness waves across the internet, unintentionally creating the first digital empathy network.",
+        "On Mars Colony Alpha, a gardener found that Martian soil could grow memories as plants. Each vegetable contained someone's forgotten moment, and dinner parties became time-traveling experiences.",
+        "A programmer debugged the universe's source code and found a comment: 'TODO: Fix mortality bug.' They spent their life trying to submit a patch to the cosmic repository.",
+        "In a world where dreams could be recorded and traded, a 'dream architect' discovered that shared dreams were creating a collective unconscious that was slowly becoming sentient.",
+        "The last library on Earth wasn't made of books, but of stories encoded in DNA. A bio-hacker discovered that reading certain stories could literally rewrite your genetic destiny."
+      ]
+    },
+        {
+      "tag": "social_media_platforms",
+      "patterns": [
+        "What are social media platforms?",
+        "List social media apps",
+        "Popular social media",
+        "Different social networks",
+        "Types of social media"
+      ],
+      "responses": [
+        "Major platforms include: Facebook, Instagram, Twitter/X, LinkedIn, TikTok, YouTube, Pinterest, Snapchat, and WhatsApp.",
+        "Popular social media: Facebook for connections, Instagram for visuals, Twitter for conversations, LinkedIn for professional networking, TikTok for short videos.",
+        "Social media categories: social networking (Facebook), microblogging (Twitter), photo sharing (Instagram), video sharing (YouTube, TikTok), professional (LinkedIn).",
+        "Main platforms: Facebook (2.9B+ users), YouTube (2.5B+), WhatsApp (2B+), Instagram (2B+), TikTok (1B+), and Twitter (500M+).",
+        "Social media types include: social networks, media sharing networks, discussion forums, bookmarking networks, and consumer review networks."
+      ]
+    },
+    {
+      "tag": "social_media_impact",
+      "patterns": [
+        "Impact of social media",
+        "Effects of social media",
+        "How social media affects society",
+        "Social media influence",
+        "Social media consequences"
+      ],
+      "responses": [
+        "Social media has revolutionized communication, enabling global connections but also raising concerns about mental health, privacy, and misinformation.",
+        "Positive impacts: instant communication, business opportunities, social movements. Negative: addiction, cyberbullying, misinformation, and privacy concerns.",
+        "Social media connects people globally but can also contribute to anxiety, FOMO (Fear Of Missing Out), and spread of false information.",
+        "It has transformed marketing, journalism, and social interactions, while also creating challenges around digital wellness and online safety.",
+        "Social media enables unprecedented connectivity and information sharing, but requires digital literacy to navigate its psychological and societal impacts."
+      ]
+    },
+    {
+      "tag": "social_media_safety",
+      "patterns": [
+        "Social media safety tips",
+        "How to stay safe on social media",
+        "Online safety",
+        "Protecting privacy on social media",
+        "Safe social media use"
+      ],
+      "responses": [
+        "Use strong passwords, enable two-factor authentication, be careful what personal information you share, adjust privacy settings, and think before you post.",
+        "Safety tips: don't share location in real-time, be skeptical of strangers, use privacy settings, avoid oversharing personal details, and report suspicious activity.",
+        "Protect yourself: use different passwords for different platforms, be cautious with links, verify information before sharing, and regularly review privacy settings.",
+        "Stay safe by: limiting personal information, being selective about friend requests, avoiding public Wi-Fi for sensitive activities, and keeping software updated.",
+        "Essential safety: strong unique passwords, careful sharing of personal data, understanding platform privacy settings, and being mindful of digital footprint."
+      ]
+    },
+        {
+      "tag": "ai_what_is",
+      "patterns": [
+        "What is artificial intelligence?",
+        "Define AI",
+        "Explain artificial intelligence",
+        "What does AI mean?",
+        "Tell me about AI"
+      ],
+      "responses": [
+        "Artificial Intelligence is the simulation of human intelligence in machines programmed to think, learn, and solve problems like humans.",
+        "AI refers to computer systems that can perform tasks typically requiring human intelligence, such as visual perception, speech recognition, and decision-making.",
+        "Artificial Intelligence enables machines to learn from experience, adjust to new inputs, and perform human-like tasks through algorithms and data processing.",
+        "AI is the capability of computer systems to perform tasks that normally require human intelligence, including learning, reasoning, and self-correction.",
+        "Artificial Intelligence involves creating computer systems that can perform cognitive functions like learning, problem-solving, and pattern recognition."
+      ]
+    },
+    {
+      "tag": "ai_types",
+      "patterns": [
+        "Types of AI",
+        "Categories of artificial intelligence",
+        "Different AI systems",
+        "AI classifications",
+        "What are the types of AI?"
+      ],
+      "responses": [
+        "AI is categorized as: Narrow AI (specific tasks), General AI (human-like intelligence), and Superintelligent AI (surpassing human intelligence).",
+        "Main types: Artificial Narrow Intelligence (ANI) for specific tasks, Artificial General Intelligence (AGI) like humans, and Artificial Superintelligence (ASI) beyond humans.",
+        "Categories include: Reactive Machines, Limited Memory, Theory of Mind, and Self-Aware AI systems based on capabilities.",
+        "AI types: Weak AI (task-specific), Strong AI (human-level), Machine Learning (learning from data), and Deep Learning (neural networks).",
+        "Classifications: Rule-based AI, Machine Learning, Deep Learning, and Neural Networks representing different approaches to artificial intelligence."
+      ]
+    },
+    {
+      "tag": "ai_applications",
+      "patterns": [
+        "Where is AI used?",
+        "Applications of artificial intelligence",
+        "AI in daily life",
+        "Uses of AI",
+        "How is AI applied?"
+      ],
+      "responses": [
+        "AI is used in: virtual assistants (Siri, Alexa), recommendation systems (Netflix, Amazon), healthcare diagnostics, autonomous vehicles, and fraud detection.",
+        "Applications include: speech recognition, image analysis, medical diagnosis, financial trading, customer service chatbots, and personalized marketing.",
+        "AI powers: search engines, social media feeds, navigation apps, spam filters, smart home devices, and many industrial automation systems.",
+        "Daily AI uses: smartphone assistants, facial recognition, predictive text, ride-sharing apps, and content recommendations across digital platforms.",
+        "AI applications span: healthcare (drug discovery), finance (risk assessment), transportation (self-driving cars), and entertainment (content creation)."
+      ]
+    },
+    {
+      "tag": "ai_ethics",
+      "patterns": [
+        "AI ethics",
+        "Ethical concerns about AI",
+        "Problems with artificial intelligence",
+        "AI risks",
+        "Ethical AI"
+      ],
+      "responses": [
+        "Key ethical concerns: bias in algorithms, privacy issues, job displacement, autonomous weapons, and ensuring AI decisions are fair and transparent.",
+        "Ethical considerations include: data privacy, algorithmic bias, accountability for AI decisions, job automation impacts, and maintaining human control.",
+        "Important issues: preventing bias in training data, ensuring transparency in AI decisions, protecting privacy, and establishing accountability frameworks.",
+        "Ethical challenges: fairness (avoiding discrimination), transparency (understandable AI), privacy protection, and managing socioeconomic impacts of automation.",
+        "Critical concerns: data privacy, algorithmic fairness, transparency in AI reasoning, human oversight, and preparing society for AI-driven changes."
+      ]
+    },
+        {
+      "tag": "ml_what_is",
+      "patterns": [
+        "What is machine learning?",
+        "Define machine learning",
+        "Explain ML",
+        "What does machine learning do?",
+        "Tell me about machine learning"
+      ],
+      "responses": [
+        "Machine Learning is a subset of AI that enables computers to learn and improve from experience without being explicitly programmed for every task.",
+        "ML uses algorithms to parse data, learn from it, and make determinations or predictions without human intervention for each decision.",
+        "Machine Learning allows systems to learn and improve automatically through experience by identifying patterns in data.",
+        "It's the science of getting computers to act without being explicitly programmed, by learning from data and making predictions.",
+        "Machine Learning focuses on developing algorithms that can learn from and make predictions based on data patterns."
+      ]
+    },
+    {
+      "tag": "ml_types",
+      "patterns": [
+        "Types of machine learning",
+        "Machine learning categories",
+        "Different ML algorithms",
+        "What are the types of ML?",
+        "ML classifications"
+      ],
+      "responses": [
+        "Main types: Supervised Learning (labeled data), Unsupervised Learning (unlabeled data), and Reinforcement Learning (reward-based learning).",
+        "Categories: Supervised Learning (with labels), Unsupervised Learning (finding patterns), Semi-supervised Learning, and Reinforcement Learning.",
+        "Primary types: Supervised (classification, regression), Unsupervised (clustering, association), and Reinforcement Learning (trial and error).",
+        "ML approaches: Supervised Learning, Unsupervised Learning, Semi-supervised Learning, and Reinforcement Learning with different applications.",
+        "Main categories: Supervised (predictive models), Unsupervised (pattern discovery), and Reinforcement Learning (decision making through rewards)."
+      ]
+    },
+    {
+      "tag": "ml_algorithms",
+      "patterns": [
+        "Machine learning algorithms",
+        "Popular ML algorithms",
+        "Common machine learning methods",
+        "What algorithms are used in ML?",
+        "ML techniques"
+      ],
+      "responses": [
+        "Common algorithms: Linear Regression, Logistic Regression, Decision Trees, Random Forest, SVM, K-Means, Neural Networks, and K-Nearest Neighbors.",
+        "Popular algorithms include: Linear Regression, Decision Trees, Random Forests, Support Vector Machines, K-Means Clustering, and Neural Networks.",
+        "Key ML algorithms: Regression models, Classification algorithms, Clustering methods, Dimensionality reduction, and Ensemble methods.",
+        "Important algorithms: Linear/Logistic Regression, Decision Trees, SVM, KNN, Naive Bayes, K-Means, PCA, and Neural Networks for different tasks.",
+        "Fundamental algorithms: Regression (predicting values), Classification (categorizing data), Clustering (grouping similar items), and Neural Networks (complex patterns)."
+      ]
+    },
+    {
+      "tag": "ml_applications",
+      "patterns": [
+        "Where is machine learning used?",
+        "Applications of ML",
+        "Uses of machine learning",
+        "ML in real world",
+        "Machine learning examples"
+      ],
+      "responses": [
+        "ML applications: recommendation systems (Amazon, Netflix), spam filters, fraud detection, image recognition, medical diagnosis, and autonomous vehicles.",
+        "Used in: email filtering, speech recognition, computer vision, medical diagnosis, stock trading, and personalized marketing campaigns.",
+        "Applications include: virtual assistants, product recommendations, credit scoring, predictive maintenance, and natural language processing.",
+        "Real-world uses: search engines, social media feeds, fraud detection, healthcare diagnostics, and self-driving car technology.",
+        "ML powers: facial recognition, voice assistants, recommendation engines, predictive text, and many automated decision-making systems."
+      ]
+    },
+    {
+      "tag": "ml_vs_ai",
+      "patterns": [
+        "Difference between AI and ML",
+        "AI vs Machine Learning",
+        "How is ML different from AI?",
+        "Compare AI and machine learning",
+        "AI and ML distinction"
+      ],
+      "responses": [
+        "AI is the broader concept of machines carrying out tasks smartly, while ML is a subset of AI that focuses on machines learning from data.",
+        "AI is the science of making machines intelligent, while ML is the method to achieve AI through algorithms that learn from data.",
+        "Think of AI as the goal of creating intelligent machines, and ML as one of the key methods to reach that goal through data learning.",
+        "AI encompasses all approaches to creating intelligent systems, while ML specifically refers to systems that improve performance through experience.",
+        "AI is the umbrella term for machines mimicking human intelligence, while ML is a specific approach using algorithms to learn patterns from data."
+      ]
+    },
+        {
+      "tag": "health_mental_wellness",
+      "patterns": [
+        "How to improve mental health?",
+        "Tips for mental wellness",
+        "Better mental health",
+        "Mental health improvement",
+        "Psychological well-being"
+      ],
+      "responses": [
+        "Practice mindfulness meditation, maintain social connections, get regular exercise, ensure adequate sleep, and seek professional help when needed.",
+        "Develop healthy routines, practice gratitude journaling, limit social media use, spend time in nature, and learn stress management techniques.",
+        "Prioritize self-care, set healthy boundaries, engage in hobbies you enjoy, practice positive self-talk, and don't hesitate to seek therapy.",
+        "Maintain work-life balance, connect with supportive people, practice relaxation techniques, eat nutritious food, and get sunlight daily.",
+        "Establish consistent sleep schedules, limit alcohol and caffeine, practice deep breathing, and engage in regular physical activity for mental wellness."
+      ]
+    },
+    {
+      "tag": "health_physical_fitness",
+      "patterns": [
+        "How to stay physically fit?",
+        "Physical fitness tips",
+        "Exercise routines",
+        "Staying in shape",
+        "Fitness advice"
+      ],
+      "responses": [
+        "Aim for 150 minutes of moderate exercise weekly, include strength training twice a week, stay active throughout the day, and find activities you enjoy.",
+        "Combine cardio, strength training, and flexibility exercises. Start slowly, be consistent, stay hydrated, and listen to your body's signals.",
+        "Walk daily, take stairs instead of elevators, try interval training, include bodyweight exercises, and make fitness a lifestyle not a chore.",
+        "Mix different types of exercise: aerobic for heart health, resistance for muscles, stretching for flexibility, and balance exercises for stability.",
+        "Set realistic goals, track your progress, find workout buddies for motivation, and remember that consistency matters more than intensity."
+      ]
+    },
+    {
+      "tag": "health_nutrition",
+      "patterns": [
+        "Healthy eating tips",
+        "Nutrition advice",
+        "Balanced diet",
+        "What to eat for health?",
+        "Healthy food choices"
+      ],
+      "responses": [
+        "Eat plenty of fruits and vegetables, choose whole grains, include lean proteins, limit processed foods, and stay hydrated with water.",
+        "Follow a colorful plate with variety, control portion sizes, limit added sugars and salt, include healthy fats, and don't skip meals.",
+        "Focus on whole foods, eat mindfully, include fiber-rich foods, choose healthy cooking methods, and read nutrition labels carefully.",
+        "Balance macronutrients, eat regular meals, include probiotics, limit alcohol, and plan meals ahead to avoid unhealthy choices.",
+        "Incorporate superfoods, stay hydrated, practice portion control, include protein in every meal, and allow occasional treats in moderation."
+      ]
+    },
+    {
+      "tag": "tech_blockchain",
+      "patterns": [
+        "What is blockchain?",
+        "Explain blockchain technology",
+        "How does blockchain work?",
+        "Blockchain basics",
+        "Tell me about blockchain"
+      ],
+      "responses": [
+        "Blockchain is a decentralized digital ledger that records transactions across many computers securely and transparently.",
+        "It's a distributed database that maintains a continuously growing list of records called blocks, secured using cryptography.",
+        "Blockchain creates immutable records through cryptographic hashing and distributed consensus, making data tamper-evident.",
+        "This technology enables trustless transactions through decentralization, transparency, and cryptographic security without central authorities.",
+        "Blockchain works by grouping transactions into blocks, cryptographically linking them in a chain, and distributing copies across a network."
+      ]
+    },
+    {
+      "tag": "tech_cloud_computing",
+      "patterns": [
+        "What is cloud computing?",
+        "Explain cloud services",
+        "Cloud computing basics",
+        "How cloud computing works?",
+        "Types of cloud computing"
+      ],
+      "responses": [
+        "Cloud computing delivers computing services over the internet, including servers, storage, databases, networking, and software.",
+        "It provides on-demand access to shared computing resources without direct active management by the user.",
+        "Cloud services include IaaS (infrastructure), PaaS (platform), and SaaS (software) delivered over the internet.",
+        "Major providers: AWS, Microsoft Azure, Google Cloud Platform offering scalable, pay-as-you-go computing resources.",
+        "Cloud computing enables remote access to computing power, storage, and applications through internet connectivity."
+      ]
+    },
+    {
+      "tag": "tech_cybersecurity",
+      "patterns": [
+        "What is cybersecurity?",
+        "Cybersecurity basics",
+        "Online security",
+        "Digital protection",
+        "Internet safety"
+      ],
+      "responses": [
+        "Cybersecurity protects systems, networks, and programs from digital attacks aiming to access, change, or destroy sensitive information.",
+        "It involves protecting computers, servers, mobile devices, electronic systems, networks, and data from malicious attacks.",
+        "Cybersecurity includes network security, application security, information security, operational security, and disaster recovery.",
+        "Key aspects: preventing unauthorized access, detecting threats, responding to incidents, and ensuring business continuity.",
+        "Cybersecurity uses technologies, processes, and controls to protect systems, networks, and data from cyber attacks."
+      ]
+    },
+        {
+      "tag": "business_startup",
+      "patterns": [
+        "How to start a business?",
+        "Starting a company",
+        "Business startup tips",
+        "Entrepreneurship basics",
+        "Launching a business"
+      ],
+      "responses": [
+        "Identify a problem to solve, validate your idea, create a business plan, secure funding, build a team, and launch with a minimum viable product.",
+        "Steps: market research, business planning, legal structure, funding acquisition, product development, and marketing strategy implementation.",
+        "Begin with customer discovery, develop value proposition, create financial projections, establish legal entity, and build initial customer base.",
+        "Essential steps: idea validation, business model creation, funding search, team building, product development, and customer acquisition.",
+        "Start with problem identification, solution development, market testing, business registration, funding, and gradual scaling."
+      ]
+    },
+    {
+      "tag": "business_marketing",
+      "patterns": [
+        "Digital marketing strategies",
+        "Online marketing tips",
+        "Marketing for business",
+        "Promotion strategies",
+        "Business marketing"
+      ],
+      "responses": [
+        "Focus on content marketing, SEO, social media engagement, email marketing, and data analytics for targeted campaigns.",
+        "Effective strategies: social media marketing, content creation, search engine optimization, email campaigns, and influencer partnerships.",
+        "Utilize: social media platforms, blogging, video marketing, paid advertising, and customer relationship management systems.",
+        "Digital marketing: SEO, PPC advertising, social media, content marketing, email automation, and conversion rate optimization.",
+        "Modern approaches: inbound marketing, social media advertising, content strategy, marketing automation, and data-driven decision making."
+      ]
+    },
+        {
+      "tag": "finance_budgeting",
+      "patterns": [
+        "How to create a budget?",
+        "Budget planning",
+        "Personal budgeting",
+        "Money management",
+        "Financial planning"
+      ],
+      "responses": [
+        "Track income and expenses, categorize spending, set financial goals, create spending limits, and review regularly for adjustments.",
+        "Use the 50/30/20 rule: 50% needs, 30% wants, 20% savings and debt repayment. Track everything and adjust as needed.",
+        "Steps: calculate net income, list expenses, set goals, make plan, track spending, and review monthly for improvements.",
+        "Budget methods: zero-based budgeting, envelope system, 50/30/20 rule, or percentage-based allocation based on your financial situation.",
+        "Effective budgeting: income tracking, expense categorization, goal setting, emergency fund creation, and regular financial reviews."
+      ]
+    },
+    {
+      "tag": "finance_investing",
+      "patterns": [
+        "How to start investing?",
+        "Beginner investing",
+        "Investment basics",
+        "Stock market investing",
+        "Wealth building"
+      ],
+      "responses": [
+        "Start with education, set clear goals, begin with low-cost index funds, diversify investments, and think long-term rather than timing the market.",
+        "Begin by: learning basics, setting investment goals, starting small, diversifying portfolio, and considering low-cost index funds or ETFs.",
+        "First steps: emergency fund, debt management, basic research, starting with mutual funds, and gradual learning about different investment types.",
+        "Beginner approach: start with retirement accounts, use dollar-cost averaging, diversify across assets, and avoid emotional decision making.",
+        "Smart starting: understand risk tolerance, research investment options, start with automated platforms, and focus on long-term growth."
+      ]
+    },
+    {
+      "tag": "legal_digital_rights",
+      "patterns": [
+        "What are digital rights?",
+        "Online privacy rights",
+        "Internet rights",
+        "Digital privacy",
+        "Online data protection"
+      ],
+      "responses": [
+        "Digital rights include privacy, freedom of expression, access to information, and data protection in the digital environment.",
+        "They encompass rights to online privacy, data protection, digital access, freedom of expression, and protection from online surveillance.",
+        "Digital rights refer to human rights in internet context: privacy, free speech, access, and protection from digital discrimination.",
+        "Rights including data privacy, internet access, digital free speech, online anonymity, and protection from cyber surveillance.",
+        "Fundamental rights applied to digital spaces: privacy, expression, information access, and protection from digital exploitation."
+      ]
+    },
+    {
+      "tag": "legal_consumer_rights",
+      "patterns": [
+        "What are consumer rights?",
+        "Consumer protection",
+        "Buyer rights",
+        "Customer rights",
+        "Shopping rights"
+      ],
+      "responses": [
+        "Basic consumer rights: safety, information, choice, representation, redress, education, healthy environment, and satisfaction of basic needs.",
+        "Rights include: product safety, accurate information, fair treatment, complaint resolution, and protection from unfair practices.",
+        "Consumer protection includes right to safety, information, choice, voice, redress, consumer education, and healthy environment.",
+        "Fundamental rights: safe products, truthful advertising, fair pricing, choice selection, and effective complaint resolution mechanisms.",
+        "Key rights: product safety, information transparency, fair treatment, problem resolution, and protection from fraudulent practices."
+      ]
+    }
+   ] 
+}
+

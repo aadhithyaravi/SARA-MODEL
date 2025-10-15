@@ -1,0 +1,12 @@
+{
+  "learning_data": {},
+  "response_patterns": [],
+  "word_associations": {},
+  "performance_metrics": {
+    "training_examples": 0,
+    "successful_learns": 0,
+    "failed_learns": 0,
+    "reinforcement_updates": 1
+  },
+  "last_updated": "2025-10-15T21:12:25.534457"
+}

@@ -1,0 +1,5 @@
+{
+    "input_size": 498,
+    "intents": ["greeting", "question", "help", "college", "python", "machine_learning", "artificial_intelligence", "unknown"],
+    "vocabulary": []
+}

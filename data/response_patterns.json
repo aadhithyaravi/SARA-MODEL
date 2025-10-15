@@ -1,0 +1,14 @@
+{
+  "templates": [
+    "Based on available information, {topic} can be described as follows: {content}",
+    "I found that {topic} involves several key aspects. Specifically, {content}",
+    "Regarding {topic}, the main information indicates that {content}",
+    "From what I understand about {topic}, the essential points are: {content}",
+    "{topic} is an interesting subject. The core concepts include {content}",
+    "When examining {topic}, we can see that {content}",
+    "The research on {topic} shows that {content}",
+    "In simple terms, {topic} can be explained as {content}",
+    "Looking at {topic}, the fundamental understanding is that {content}",
+    "To answer your question about {topic}, here's what I know: {content}"
+  ]
+}

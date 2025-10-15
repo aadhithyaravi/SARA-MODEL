@@ -1,0 +1,16 @@
+{
+  "learned_responses": {
+    "what is python": "Python is a high-level programming language known for its simplicity and readability. It's widely used in web development, data science, and automation.",
+    "hello": "Hello! How can I help you today?",
+    "hi": "Hello! How can I assist you?",
+    "thank you": "You're welcome! Is there anything else you'd like to know?",
+    "what is machine learning": "Machine learning is a subset of artificial intelligence that enables computers to learn from data without explicit programming. It includes techniques like supervised learning, unsupervised learning, and reinforcement learning.",
+    "how does ai work": "Artificial intelligence works by using algorithms and statistical models to analyze data, identify patterns, and make decisions or predictions based on that analysis.",
+    "what is programming": "Programming is the process of creating instructions for computers to execute. It involves writing code in programming languages to solve problems and build applications.",
+    "explain algorithms": "Algorithms are step-by-step procedures or formulas for solving problems. They are fundamental to computer science and are used for data processing, calculations, and automated reasoning.",
+    "what are data structures": "Data structures are ways of organizing and storing data in computers so that it can be accessed and modified efficiently. Common examples include arrays, linked lists, stacks, queues, trees, and graphs."
+  },
+  "user_preferences": {},
+  "conversation_patterns": {},
+  "last_updated": "2025-10-15T22:06:09.906894"
+}
