@@ -1,0 +1,91 @@
+{
+  "benchmark_info": {
+    "timestamp": "2025-10-16T11:54:43.661690",
+    "iterations": 10,
+    "queries_per_iteration": 10,
+    "analysis_method": "scikit-learn_statistical"
+  },
+  "results": [
+    {
+      "iteration": 1,
+      "timestamp": "2025-10-16T11:53:31.767656",
+      "queries": [
+        {
+          "query": "hello",
+          "response_time": 2.8071634769439697,
+          "memory_used": 172.91796875,
+          "success": true,
+          "response_length": 65
+        },
+        {
+          "query": "what time is it",
+          "response_time": 0.0038788318634033203,
+          "memory_used": 0.00390625,
+          "success": true,
+          "response_length": 34
+        },
+        {
+          "query": "calculate 15 + 25",
+          "response_time": 0.0024983882904052734,
+          "memory_used": 0.0078125,
+          "success": true,
+          "response_length": 38
+        },
+        {
+          "query": "tell me a joke",
+          "response_time": 0.0030231475830078125,
+          "memory_used": 0.0,
+          "success": true,
+          "response_length": 55
+        },
+        {
+          "query": "what is python",
+          "response_time": 0.05121731758117676,
+          "memory_used": 2.484375,
+          "success": true,
+          "response_length": 156
+        },
+        {
+          "query": "system info",
+          "response_time": 0.05609703063964844,
+          "memory_used": 0.09375,
+          "success": true,
+          "response_length": 271
+        },
+        {
+          "query": "list files",
+          "response_time": 0.0040895938873291016,
+          "memory_used": 0.0,
+          "success": true,
+          "response_length": 299
+        },
+        {
+          "query": "how are you",
+          "response_time": 0.0028798580169677734,
+          "memory_used": 0.0,
+          "success": true,
+          "response_length": 46
+        },
+        {
+          "query": "random number between 1 and 100",
+          "response_time": 0.002358675003051758,
+          "memory_used": 0.0,
+          "success": true,
+          "response_length": 68
+        },
+        {
+          "query": "explain machine learning",
+          "response_time": 0.004208087921142578,
+          "memory_used": 0.0,
+          "success": true,
+          "response_length": 53
+        }
+      ],
+      "cpu_avg": 7.123076923076923,
+      "cpu_max": 23.8,
+      "cpu_std": 6.03313336706989,
+      "memory_avg": 79.95384615384616,
+      "memory_max": 80.2,
+      "memory_std": 0.2925100514127932,
+      "gpu_avg": 0.0,
+      "gpu_max": 

@@ -1,0 +1,866 @@
+2025-10-16 10:26:41,965 - BENCHMARK - INFO - 🚀 Starting benchmark with 3 iterations
+2025-10-16 10:26:41,969 - BENCHMARK - INFO - 🔍 System monitoring started
+2025-10-16 10:26:47,138 - BENCHMARK - INFO - ✅ Loading model from models/Prodigy_model.pth
+2025-10-16 10:26:47,140 - BENCHMARK - WARNING - ⚠️ Could not load existing model: Error(s) in loading state_dict for AdaptiveModel:
+	Missing key(s) in state_dict: "layers.0.weight", "layers.0.bias", "layers.1.weight", "layers.1.bias", "layers.2.weight", "layers.2.bias". 
+	Unexpected key(s) in state_dict: "fc1.weight", "fc1.bias", "fc2.weight", "fc2.bias", "fc3.weight", "fc3.bias". 
+2025-10-16 10:26:47,140 - BENCHMARK - INFO - 🔄 Creating fallback Prodigy Model
+2025-10-16 10:26:47,143 - BENCHMARK - INFO - 🎯 Loaded 166 intents from data/intents.json
+2025-10-16 10:26:47,145 - BENCHMARK - INFO - 📚 Built vocabulary with 758 words from intents
+2025-10-16 10:26:47,146 - BENCHMARK - INFO - 🤖 Prodigy Model initialized successfully
+2025-10-16 10:26:47,146 - BENCHMARK - INFO - 📝 Loaded 10 response templates
+2025-10-16 10:26:47,147 - BENCHMARK - INFO - 🎨 Hybrid Generator initialized
+2025-10-16 10:26:47,147 - BENCHMARK - INFO - 🔤 Advanced Spelling Corrector initialized
+2025-10-16 10:26:47,147 - BENCHMARK - INFO - 🎯 Advanced Function Executor initialized
+2025-10-16 10:26:47,148 - BENCHMARK - INFO - 📚 Loaded 0 learning examples
+2025-10-16 10:26:47,148 - BENCHMARK - INFO - 🎓 Enhanced Model Trainer initialized
+2025-10-16 10:26:47,148 - BENCHMARK - INFO - 💾 Creating new memory file
+2025-10-16 10:26:47,148 - BENCHMARK - INFO - 🤖 AI Assistant initialized with advanced spelling correction
+2025-10-16 10:26:47,148 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 10:26:47,149 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 10:26:47,149 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:26:47,651 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 10:26:47,652 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 10:26:47,653 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:26:48,155 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 10:26:48,156 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 10:26:48,156 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:26:48,659 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 10:26:48,660 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 10:26:48,661 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:26:49,163 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 10:26:51,669 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is patron.'
+2025-10-16 10:26:51,669 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is patron.'
+2025-10-16 10:26:51,670 - BENCHMARK - INFO - 🎯 Pattern matched: ask_definition
+2025-10-16 10:26:51,670 - BENCHMARK - INFO - 🔍 Query classified as 'technical' with confidence 1.00
+2025-10-16 10:26:51,787 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is patron.'
+2025-10-16 10:26:51,788 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is patron.'
+2025-10-16 10:26:51,788 - BENCHMARK - INFO - 🎯 Pattern matched: ask_definition
+2025-10-16 10:26:51,788 - BENCHMARK - INFO - ✅ High-accuracy response generated: I understand you're asking about what is patron. This appears to be a technical topic where I can pr...
+2025-10-16 10:26:52,290 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 10:26:52,290 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 10:26:52,329 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:26:52,831 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 10:26:52,832 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 10:26:52,833 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:26:53,335 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 10:26:53,336 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 10:26:53,336 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:26:53,839 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 10:26:53,840 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 10:26:53,841 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:26:54,343 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 10:26:54,343 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 10:26:54,343 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:26:56,857 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 10:26:56,857 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 10:26:56,858 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:26:57,360 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 10:26:57,360 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 10:26:57,361 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:26:57,862 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 10:26:57,865 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 10:26:57,866 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:26:58,368 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 10:26:58,370 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 10:26:58,371 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:26:58,873 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 10:26:59,025 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is patron.'
+2025-10-16 10:26:59,026 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is patron.'
+2025-10-16 10:26:59,026 - BENCHMARK - INFO - 🎯 Pattern matched: ask_definition
+2025-10-16 10:26:59,026 - BENCHMARK - INFO - 🔍 Query classified as 'technical' with confidence 1.00
+2025-10-16 10:26:59,149 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is patron.'
+2025-10-16 10:26:59,150 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is patron.'
+2025-10-16 10:26:59,150 - BENCHMARK - INFO - 🎯 Pattern matched: ask_definition
+2025-10-16 10:26:59,150 - BENCHMARK - INFO - ✅ High-accuracy response generated: I understand you're asking about what is patron. This appears to be a technical topic where I can pr...
+2025-10-16 10:26:59,653 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 10:26:59,654 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 10:26:59,655 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:00,158 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 10:27:00,159 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 10:27:00,161 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:00,662 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 10:27:00,663 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 10:27:00,663 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:01,165 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 10:27:01,165 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 10:27:01,166 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:01,670 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 10:27:01,672 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 10:27:01,673 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:04,182 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 10:27:04,183 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 10:27:04,189 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:04,691 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 10:27:04,692 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 10:27:04,693 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:05,195 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 10:27:05,196 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 10:27:05,196 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:05,698 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 10:27:05,699 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 10:27:05,700 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:06,202 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 10:27:06,386 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is patron.'
+2025-10-16 10:27:06,387 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is patron.'
+2025-10-16 10:27:06,387 - BENCHMARK - INFO - 🎯 Pattern matched: ask_definition
+2025-10-16 10:27:06,388 - BENCHMARK - INFO - 🔍 Query classified as 'technical' with confidence 1.00
+2025-10-16 10:27:06,532 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is patron.'
+2025-10-16 10:27:06,533 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is patron.'
+2025-10-16 10:27:06,534 - BENCHMARK - INFO - 🎯 Pattern matched: ask_definition
+2025-10-16 10:27:06,534 - BENCHMARK - INFO - ✅ High-accuracy response generated: I understand you're asking about what is patron. This appears to be a technical topic where I can pr...
+2025-10-16 10:27:07,036 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 10:27:07,037 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 10:27:07,037 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:07,539 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 10:27:07,539 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 10:27:07,540 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:08,041 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 10:27:08,042 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 10:27:08,042 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:08,544 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 10:27:08,544 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 10:27:08,544 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:09,047 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 10:27:09,048 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 10:27:09,048 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:27:09,930 - BENCHMARK - INFO - 🔍 System monitoring stopped
+2025-10-16 10:27:10,034 - BENCHMARK - ERROR - Benchmark failed: Object of type int64 is not JSON serializable
+2025-10-16 10:34:12,200 - BENCHMARK - INFO - 🚀 Starting benchmark with 5 iterations
+2025-10-16 10:34:12,204 - BENCHMARK - INFO - 🔍 System monitoring started
+2025-10-16 10:34:17,791 - BENCHMARK - INFO - ✅ Loading model from models/Prodigy_model.pth
+2025-10-16 10:34:17,792 - BENCHMARK - WARNING - ⚠️ Could not load existing model: Error(s) in loading state_dict for AdaptiveModel:
+	Missing key(s) in state_dict: "layers.0.weight", "layers.0.bias", "layers.1.weight", "layers.1.bias", "layers.2.weight", "layers.2.bias". 
+	Unexpected key(s) in state_dict: "fc1.weight", "fc1.bias", "fc2.weight", "fc2.bias", "fc3.weight", "fc3.bias". 
+2025-10-16 10:34:17,793 - BENCHMARK - INFO - 🔄 Creating fallback Prodigy Model
+2025-10-16 10:34:17,795 - BENCHMARK - INFO - 🎯 Loaded 166 intents from data/intents.json
+2025-10-16 10:34:17,797 - BENCHMARK - INFO - 📚 Built vocabulary with 758 words from intents
+2025-10-16 10:34:17,798 - BENCHMARK - INFO - 🤖 Prodigy Model initialized successfully
+2025-10-16 10:34:17,798 - BENCHMARK - INFO - 📝 Loaded 10 response templates
+2025-10-16 10:34:17,799 - BENCHMARK - INFO - 🎨 Hybrid Generator initialized
+2025-10-16 10:34:17,799 - BENCHMARK - INFO - 🔤 Enhanced Spelling Corrector initialized
+2025-10-16 10:34:17,799 - BENCHMARK - INFO - 🎯 Advanced Function Executor initialized
+2025-10-16 10:34:17,800 - BENCHMARK - INFO - 📚 Loaded 0 learning examples
+2025-10-16 10:34:17,800 - BENCHMARK - INFO - 🎓 Enhanced Model Trainer initialized
+2025-10-16 10:34:17,800 - BENCHMARK - INFO - 💾 Creating new memory file
+2025-10-16 10:34:17,801 - BENCHMARK - INFO - 🤖 AI Assistant initialized with advanced spelling correction
+2025-10-16 10:34:17,801 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 10:34:17,801 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 10:34:17,801 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:18,304 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 10:34:18,305 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 10:34:18,306 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:18,808 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 10:34:18,809 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 10:34:18,809 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:19,311 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 10:34:19,311 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 10:34:19,312 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:19,814 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 10:34:19,865 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is python.'
+2025-10-16 10:34:19,865 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is python.'
+2025-10-16 10:34:19,866 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 10:34:19,867 - BENCHMARK - INFO - 🚀 Using high-accuracy local knowledge response
+2025-10-16 10:34:19,867 - BENCHMARK - INFO - ✅ High-accuracy response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 10:34:20,369 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 10:34:20,370 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 10:34:20,419 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:20,922 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 10:34:20,923 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 10:34:20,925 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:21,427 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 10:34:21,429 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 10:34:21,429 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:21,940 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 10:34:21,941 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 10:34:21,941 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:22,444 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 10:34:22,444 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 10:34:22,445 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:24,955 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 10:34:24,956 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 10:34:24,957 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:25,464 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 10:34:25,465 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 10:34:25,466 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:25,969 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 10:34:25,971 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 10:34:25,972 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:26,474 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 10:34:26,475 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 10:34:26,476 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:26,978 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 10:34:26,979 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is python.'
+2025-10-16 10:34:26,979 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is python.'
+2025-10-16 10:34:26,980 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 10:34:26,980 - BENCHMARK - INFO - 🚀 Using high-accuracy local knowledge response
+2025-10-16 10:34:26,981 - BENCHMARK - INFO - ✅ High-accuracy response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 10:34:27,483 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 10:34:27,484 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 10:34:27,485 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:27,988 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 10:34:27,990 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 10:34:27,991 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:28,494 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 10:34:28,495 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 10:34:28,496 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:28,998 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 10:34:29,000 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 10:34:29,000 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:29,502 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 10:34:29,503 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 10:34:29,504 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:32,010 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 10:34:32,011 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 10:34:32,012 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:32,514 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 10:34:32,514 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 10:34:32,515 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:33,017 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 10:34:33,018 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 10:34:33,018 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:33,520 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 10:34:33,521 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 10:34:33,521 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:34,023 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 10:34:34,024 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is python.'
+2025-10-16 10:34:34,025 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is python.'
+2025-10-16 10:34:34,025 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 10:34:34,027 - BENCHMARK - INFO - 🚀 Using high-accuracy local knowledge response
+2025-10-16 10:34:34,028 - BENCHMARK - INFO - ✅ High-accuracy response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 10:34:34,532 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 10:34:34,532 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 10:34:34,533 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:35,037 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 10:34:35,039 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 10:34:35,042 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:35,547 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 10:34:35,547 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 10:34:35,549 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:36,053 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 10:34:36,055 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 10:34:36,060 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:36,564 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 10:34:36,565 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 10:34:36,566 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:39,073 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 10:34:39,073 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 10:34:39,074 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:39,575 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 10:34:39,576 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 10:34:39,577 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:40,079 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 10:34:40,080 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 10:34:40,080 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:40,581 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 10:34:40,582 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 10:34:40,583 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:41,084 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 10:34:41,085 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is python.'
+2025-10-16 10:34:41,085 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is python.'
+2025-10-16 10:34:41,086 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 10:34:41,086 - BENCHMARK - INFO - 🚀 Using high-accuracy local knowledge response
+2025-10-16 10:34:41,086 - BENCHMARK - INFO - ✅ High-accuracy response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 10:34:41,587 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 10:34:41,588 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 10:34:41,589 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:42,091 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 10:34:42,092 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 10:34:42,093 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:42,594 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 10:34:42,595 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 10:34:42,595 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:43,098 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 10:34:43,099 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 10:34:43,100 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:43,603 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 10:34:43,605 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 10:34:43,605 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:46,113 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 10:34:46,114 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 10:34:46,115 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:46,617 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 10:34:46,618 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 10:34:46,619 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:47,121 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 10:34:47,121 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 10:34:47,122 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:47,625 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 10:34:47,626 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 10:34:47,627 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:48,130 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 10:34:48,131 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is python.'
+2025-10-16 10:34:48,131 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is python.'
+2025-10-16 10:34:48,132 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 10:34:48,133 - BENCHMARK - INFO - 🚀 Using high-accuracy local knowledge response
+2025-10-16 10:34:48,134 - BENCHMARK - INFO - ✅ High-accuracy response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 10:34:48,636 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 10:34:48,637 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 10:34:48,638 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:49,140 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 10:34:49,141 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 10:34:49,143 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:49,645 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 10:34:49,646 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 10:34:49,647 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:50,148 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 10:34:50,149 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 10:34:50,149 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:50,651 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 10:34:50,653 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 10:34:50,653 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 10:34:51,384 - BENCHMARK - INFO - 🔍 System monitoring stopped
+2025-10-16 10:34:51,479 - BENCHMARK - ERROR - Benchmark failed: Object of type int64 is not JSON serializable
+2025-10-16 11:13:17,330 - BENCHMARK - INFO - 🚀 Starting benchmark with 6 iterations
+2025-10-16 11:13:17,335 - BENCHMARK - INFO - 🔍 System monitoring started
+2025-10-16 11:13:22,117 - BENCHMARK - INFO - ✅ Loading model from models/Prodigy_model.pth
+2025-10-16 11:13:22,121 - BENCHMARK - WARNING - ⚠️ Could not load existing model: Error(s) in loading state_dict for AdaptiveModel:
+	Missing key(s) in state_dict: "layers.0.weight", "layers.0.bias", "layers.1.weight", "layers.1.bias", "layers.2.weight", "layers.2.bias". 
+	Unexpected key(s) in state_dict: "fc1.weight", "fc1.bias", "fc2.weight", "fc2.bias", "fc3.weight", "fc3.bias". 
+2025-10-16 11:13:22,121 - BENCHMARK - INFO - 🔄 Creating fallback Prodigy Model
+2025-10-16 11:13:22,126 - BENCHMARK - INFO - 🎯 Loaded 166 intents from data/intents.json
+2025-10-16 11:13:22,131 - BENCHMARK - INFO - 📚 Built vocabulary with 758 words from intents
+2025-10-16 11:13:22,132 - BENCHMARK - INFO - 🤖 Prodigy Model initialized successfully
+2025-10-16 11:13:22,133 - BENCHMARK - INFO - 📝 Loaded 10 response templates
+2025-10-16 11:13:22,135 - BENCHMARK - INFO - 🎨 Hybrid Generator initialized
+2025-10-16 11:13:22,136 - BENCHMARK - INFO - 🔤 Enhanced Spelling Corrector initialized
+2025-10-16 11:13:22,137 - BENCHMARK - INFO - 🎯 Advanced Function Executor initialized
+2025-10-16 11:13:22,140 - BENCHMARK - INFO - 📚 Loaded 0 learning examples
+2025-10-16 11:13:22,141 - BENCHMARK - INFO - 🎓 Enhanced Model Trainer initialized
+2025-10-16 11:13:22,142 - BENCHMARK - INFO - 💾 Creating new memory file
+2025-10-16 11:13:22,144 - BENCHMARK - INFO - 🤖 AI Assistant initialized with advanced spelling correction
+2025-10-16 11:13:22,145 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:13:22,146 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:13:22,147 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:22,651 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:13:22,652 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:13:22,653 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:23,156 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:13:23,158 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:13:23,159 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:23,662 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:13:23,663 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:13:23,664 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:24,168 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:13:24,251 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:13:24,251 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:13:24,252 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:13:24,252 - BENCHMARK - INFO - 🚀 Using high-accuracy local knowledge response
+2025-10-16 11:13:24,253 - BENCHMARK - INFO - ✅ High-accuracy response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:13:24,755 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:13:24,756 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:13:24,808 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:25,312 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:13:25,314 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:13:25,316 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:25,819 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:13:25,821 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:13:25,822 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:26,326 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:13:26,327 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:13:26,327 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:26,830 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:13:26,831 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:13:26,832 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:29,339 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:13:29,340 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:13:29,340 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:29,842 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:13:29,843 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:13:29,845 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:30,347 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:13:30,349 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:13:30,350 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:30,854 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:13:30,854 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:13:30,855 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:31,358 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:13:31,360 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:13:31,361 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:13:31,362 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:13:31,363 - BENCHMARK - INFO - 🚀 Using high-accuracy local knowledge response
+2025-10-16 11:13:31,364 - BENCHMARK - INFO - ✅ High-accuracy response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:13:31,868 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:13:31,870 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:13:31,871 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:32,373 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:13:32,374 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:13:32,376 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:32,880 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:13:32,881 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:13:32,881 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:33,383 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:13:33,384 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:13:33,385 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:33,887 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:13:33,888 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:13:33,889 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:36,397 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:13:36,398 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:13:36,399 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:36,902 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:13:36,904 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:13:36,905 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:37,408 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:13:37,409 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:13:37,410 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:37,912 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:13:37,913 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:13:37,914 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:38,416 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:13:38,418 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:13:38,418 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:13:38,419 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:13:38,420 - BENCHMARK - INFO - 🚀 Using high-accuracy local knowledge response
+2025-10-16 11:13:38,422 - BENCHMARK - INFO - ✅ High-accuracy response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:13:38,927 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:13:38,928 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:13:38,929 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:39,432 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:13:39,432 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:13:39,434 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:39,939 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:13:39,941 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:13:39,944 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:40,447 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:13:40,448 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:13:40,449 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:40,952 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:13:40,953 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:13:40,954 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:43,459 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:13:43,460 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:13:43,460 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:43,962 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:13:43,963 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:13:43,964 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:44,466 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:13:44,466 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:13:44,467 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:44,969 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:13:44,971 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:13:44,972 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:45,475 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:13:45,478 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:13:45,479 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:13:45,480 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:13:45,482 - BENCHMARK - INFO - 🚀 Using high-accuracy local knowledge response
+2025-10-16 11:13:45,483 - BENCHMARK - INFO - ✅ High-accuracy response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:13:45,987 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:13:45,989 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:13:45,989 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:46,496 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:13:46,497 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:13:46,499 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:47,004 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:13:47,005 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:13:47,005 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:47,510 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:13:47,513 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:13:47,514 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:48,021 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:13:48,022 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:13:48,023 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:50,533 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:13:50,534 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:13:50,535 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:51,041 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:13:51,043 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:13:51,045 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:51,547 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:13:51,548 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:13:51,549 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:52,051 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:13:52,052 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:13:52,052 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:52,554 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:13:52,554 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:13:52,555 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:13:52,555 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:13:52,556 - BENCHMARK - INFO - 🚀 Using high-accuracy local knowledge response
+2025-10-16 11:13:52,556 - BENCHMARK - INFO - ✅ High-accuracy response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:13:53,058 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:13:53,058 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:13:53,058 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:53,560 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:13:53,560 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:13:53,561 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:54,062 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:13:54,063 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:13:54,064 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:54,565 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:13:54,566 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:13:54,567 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:55,069 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:13:55,069 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:13:55,070 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:57,574 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:13:57,575 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:13:57,576 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:58,077 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:13:58,078 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:13:58,078 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:58,580 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:13:58,581 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:13:58,582 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:59,084 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:13:59,084 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:13:59,085 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:13:59,587 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:13:59,589 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:13:59,590 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:13:59,590 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:13:59,590 - BENCHMARK - INFO - 🚀 Using high-accuracy local knowledge response
+2025-10-16 11:13:59,591 - BENCHMARK - INFO - ✅ High-accuracy response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:14:00,093 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:14:00,094 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:14:00,095 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:14:00,596 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:14:00,597 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:14:00,598 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:14:01,100 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:14:01,101 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:14:01,101 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:14:01,603 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:14:01,603 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:14:01,604 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:14:02,106 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:14:02,107 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:14:02,108 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:14:02,748 - BENCHMARK - INFO - 🔍 System monitoring stopped
+2025-10-16 11:14:02,885 - BENCHMARK - ERROR - Benchmark failed: Object of type int64 is not JSON serializable
+2025-10-16 11:53:31,762 - BENCHMARK - INFO - 🚀 Starting benchmark with 10 iterations
+2025-10-16 11:53:31,766 - BENCHMARK - INFO - 🔍 System monitoring started
+2025-10-16 11:53:34,556 - BENCHMARK - INFO - ✅ Loading model from models/Prodigy_model.pth
+2025-10-16 11:53:34,556 - BENCHMARK - INFO - 🔄 Remapped key: fc1.weight -> layers.0.weight
+2025-10-16 11:53:34,557 - BENCHMARK - INFO - 🔄 Remapped key: fc1.bias -> layers.0.bias
+2025-10-16 11:53:34,557 - BENCHMARK - INFO - 🔄 Remapped key: fc2.weight -> layers.1.weight
+2025-10-16 11:53:34,557 - BENCHMARK - INFO - 🔄 Remapped key: fc2.bias -> layers.1.bias
+2025-10-16 11:53:34,557 - BENCHMARK - INFO - 🔄 Remapped key: fc3.weight -> layers.2.weight
+2025-10-16 11:53:34,558 - BENCHMARK - INFO - 🔄 Remapped key: fc3.bias -> layers.2.bias
+2025-10-16 11:53:34,561 - BENCHMARK - INFO - 📐 Model architecture: input=730, output=154
+2025-10-16 11:53:34,563 - BENCHMARK - INFO - 🎯 Loaded 166 intents from data/intents.json
+2025-10-16 11:53:34,566 - BENCHMARK - INFO - 📚 Built vocabulary with 758 words from intents
+2025-10-16 11:53:34,567 - BENCHMARK - INFO - 🤖 Prodigy Model initialized successfully
+2025-10-16 11:53:34,568 - BENCHMARK - INFO - 📝 Loaded 10 response templates
+2025-10-16 11:53:34,570 - BENCHMARK - INFO - 🎨 Hybrid Generator initialized
+2025-10-16 11:53:34,571 - BENCHMARK - INFO - 🔤 Enhanced Spelling Corrector initialized
+2025-10-16 11:53:34,571 - BENCHMARK - INFO - 🎯 Advanced Function Executor initialized
+2025-10-16 11:53:34,572 - BENCHMARK - INFO - 📚 Loaded 0 learning examples
+2025-10-16 11:53:34,572 - BENCHMARK - INFO - 🎓 Enhanced Model Trainer initialized
+2025-10-16 11:53:34,573 - BENCHMARK - INFO - 💾 Creating new memory file
+2025-10-16 11:53:34,573 - BENCHMARK - INFO - 🤖 Enhanced AI Assistant initialized
+2025-10-16 11:53:34,573 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:53:34,574 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:53:34,574 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:35,077 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:53:35,078 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:53:35,079 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:35,583 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:53:35,584 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:53:35,585 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:36,089 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:53:36,090 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:53:36,091 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:36,593 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:53:36,642 - BENCHMARK - INFO - 🔤 Corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:53:36,642 - BENCHMARK - INFO - 🔤 Query corrected: 'what is python' -> 'What is python.'
+2025-10-16 11:53:36,642 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:53:36,643 - BENCHMARK - INFO - 🚀 Using high-quality local knowledge response
+2025-10-16 11:53:36,643 - BENCHMARK - INFO - ✅ Response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:53:37,145 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:53:37,146 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:53:37,199 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:37,703 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:53:37,704 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:53:37,706 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:38,208 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:53:38,209 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:53:38,210 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:38,714 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:53:38,715 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:53:38,716 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:39,218 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:53:39,221 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:53:39,222 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:41,744 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:53:41,745 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:53:41,745 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:42,249 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:53:42,250 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:53:42,250 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:42,752 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:53:42,753 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:53:42,756 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:43,258 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:53:43,259 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:53:43,260 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:43,762 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:53:43,763 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:53:43,764 - BENCHMARK - INFO - 🚀 Using high-quality local knowledge response
+2025-10-16 11:53:43,765 - BENCHMARK - INFO - ✅ Response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:53:44,267 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:53:44,268 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:53:44,268 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:44,770 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:53:44,771 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:53:44,773 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:45,278 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:53:45,280 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:53:45,281 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:45,782 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:53:45,783 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:53:45,783 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:46,285 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:53:46,286 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:53:46,286 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:48,794 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:53:48,794 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:53:48,796 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:49,297 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:53:49,298 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:53:49,298 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:49,800 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:53:49,801 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:53:49,801 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:50,303 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:53:50,304 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:53:50,305 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:50,807 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:53:50,808 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:53:50,808 - BENCHMARK - INFO - 🚀 Using high-quality local knowledge response
+2025-10-16 11:53:50,809 - BENCHMARK - INFO - ✅ Response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:53:51,313 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:53:51,316 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:53:51,318 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:51,821 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:53:51,821 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:53:51,824 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:52,326 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:53:52,326 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:53:52,327 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:52,829 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:53:52,829 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:53:52,831 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:53,333 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:53:53,334 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:53:53,335 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:55,851 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:53:55,852 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:53:55,855 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:56,359 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:53:56,360 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:53:56,360 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:56,863 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:53:56,864 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:53:56,866 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:57,369 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:53:57,370 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:53:57,370 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:57,875 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:53:57,876 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:53:57,877 - BENCHMARK - INFO - 🚀 Using high-quality local knowledge response
+2025-10-16 11:53:57,878 - BENCHMARK - INFO - ✅ Response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:53:58,389 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:53:58,390 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:53:58,391 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:58,893 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:53:58,894 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:53:58,895 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:59,397 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:53:59,398 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:53:59,399 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:53:59,900 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:53:59,901 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:53:59,901 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:00,407 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:54:00,407 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:54:00,408 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:02,916 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:54:02,917 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:54:02,917 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:03,420 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:54:03,421 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:54:03,422 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:03,925 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:54:03,926 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:54:03,928 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:04,430 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:54:04,430 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:54:04,431 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:04,932 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:54:04,933 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:54:04,934 - BENCHMARK - INFO - 🚀 Using high-quality local knowledge response
+2025-10-16 11:54:04,935 - BENCHMARK - INFO - ✅ Response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:54:05,437 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:54:05,437 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:54:05,438 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:05,939 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:54:05,940 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:54:05,940 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:06,443 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:54:06,443 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:54:06,444 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:06,946 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:54:06,947 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:54:06,947 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:07,451 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:54:07,452 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:54:07,453 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:09,960 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:54:09,961 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:54:09,962 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:10,465 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:54:10,465 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:54:10,466 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:10,969 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:54:10,970 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:54:10,971 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:11,474 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:54:11,476 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:54:11,479 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:11,983 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:54:11,984 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:54:11,984 - BENCHMARK - INFO - 🚀 Using high-quality local knowledge response
+2025-10-16 11:54:11,984 - BENCHMARK - INFO - ✅ Response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:54:12,486 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:54:12,488 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:54:12,488 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:12,991 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:54:12,992 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:54:12,994 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:13,497 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:54:13,498 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:54:13,499 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:14,002 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:54:14,002 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:54:14,004 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:14,505 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:54:14,506 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:54:14,506 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:17,014 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:54:17,014 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:54:17,015 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:17,518 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:54:17,519 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:54:17,520 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:18,023 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:54:18,025 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:54:18,026 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:18,528 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:54:18,529 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:54:18,530 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:19,033 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:54:19,034 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:54:19,035 - BENCHMARK - INFO - 🚀 Using high-quality local knowledge response
+2025-10-16 11:54:19,035 - BENCHMARK - INFO - ✅ Response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:54:19,539 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:54:19,540 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:54:19,541 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:20,043 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:54:20,044 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:54:20,046 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:20,548 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:54:20,549 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:54:20,549 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:21,053 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:54:21,054 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:54:21,054 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:21,560 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:54:21,561 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:54:21,562 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:24,067 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:54:24,068 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:54:24,068 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:24,570 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:54:24,571 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:54:24,573 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:25,075 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:54:25,076 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:54:25,077 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:25,580 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:54:25,581 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:54:25,581 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:26,084 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:54:26,085 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:54:26,086 - BENCHMARK - INFO - 🚀 Using high-quality local knowledge response
+2025-10-16 11:54:26,087 - BENCHMARK - INFO - ✅ Response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:54:26,589 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:54:26,589 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:54:26,590 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:27,094 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:54:27,095 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:54:27,097 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:27,602 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:54:27,603 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:54:27,604 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:28,108 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:54:28,108 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:54:28,109 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:28,611 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:54:28,611 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:54:28,611 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:31,127 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:54:31,129 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:54:31,130 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:31,633 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:54:31,634 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:54:31,635 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:32,137 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:54:32,138 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:54:32,139 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:32,642 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:54:32,644 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:54:32,644 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:33,146 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:54:33,147 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:54:33,147 - BENCHMARK - INFO - 🚀 Using high-quality local knowledge response
+2025-10-16 11:54:33,148 - BENCHMARK - INFO - ✅ Response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:54:33,650 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:54:33,650 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:54:33,651 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:34,153 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:54:34,154 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:54:34,156 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:34,659 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:54:34,660 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:54:34,661 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:35,167 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:54:35,168 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:54:35,168 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:35,671 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:54:35,672 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:54:35,673 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:38,182 - BENCHMARK - INFO - 🔍 Processing query: 'hello'
+2025-10-16 11:54:38,184 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hello'
+2025-10-16 11:54:38,184 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:38,687 - BENCHMARK - INFO - 🔍 Processing query: 'what time is it'
+2025-10-16 11:54:38,688 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'time'
+2025-10-16 11:54:38,688 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:39,191 - BENCHMARK - INFO - 🔍 Processing query: 'calculate 15 + 25'
+2025-10-16 11:54:39,192 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'calculate'
+2025-10-16 11:54:39,193 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:39,695 - BENCHMARK - INFO - 🔍 Processing query: 'tell me a joke'
+2025-10-16 11:54:39,696 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'joke'
+2025-10-16 11:54:39,697 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:40,200 - BENCHMARK - INFO - 🔍 Processing query: 'what is python'
+2025-10-16 11:54:40,201 - BENCHMARK - INFO - 💾 Found exact match in learned_responses
+2025-10-16 11:54:40,201 - BENCHMARK - INFO - 🚀 Using high-quality local knowledge response
+2025-10-16 11:54:40,202 - BENCHMARK - INFO - ✅ Response generated: Python is a high-level programming language known for its simplicity and readability. It's widely us...
+2025-10-16 11:54:40,705 - BENCHMARK - INFO - 🔍 Processing query: 'system info'
+2025-10-16 11:54:40,706 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'system info'
+2025-10-16 11:54:40,708 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:41,212 - BENCHMARK - INFO - 🔍 Processing query: 'list files'
+2025-10-16 11:54:41,213 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'list files'
+2025-10-16 11:54:41,215 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:41,719 - BENCHMARK - INFO - 🔍 Processing query: 'how are you'
+2025-10-16 11:54:41,720 - BENCHMARK - INFO - 🔧 Process trigger detected: 'how are you'
+2025-10-16 11:54:41,720 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:42,227 - BENCHMARK - INFO - 🔍 Processing query: 'random number between 1 and 100'
+2025-10-16 11:54:42,227 - BENCHMARK - INFO - 🎯 Basic trigger detected: 'random number'
+2025-10-16 11:54:42,228 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:42,737 - BENCHMARK - INFO - 🔍 Processing query: 'explain machine learning'
+2025-10-16 11:54:42,738 - BENCHMARK - INFO - 🔧 Process trigger detected: 'hi'
+2025-10-16 11:54:42,739 - BENCHMARK - INFO - 🎯 Using trigger function response
+2025-10-16 11:54:43,551 - BENCHMARK - INFO - 🔍 System monitoring stopped
+2025-10-16 11:54:43,663 - BENCHMARK - ERROR - Benchmark failed: Object of type int64 is not JSON serializable

@@ -1,5 +1,5 @@
 """
-🔤 ADVANCED SPELLING CORRECTOR - Handles misspellings and grammatical errors
+🔤 ADVANCED SPELLING CORRECTOR - Enhanced with better tech term recognition
 """
 import re
 import logging
@@ -24,7 +24,7 @@ logging.basicConfig(level=logging.INFO)
 
 class AdvancedSpellingCorrector:
     """
-    Advanced spelling correction with context awareness
+    Enhanced spelling correction with better tech term protection
     """
     
     def __init__(self):
@@ -47,9 +47,11 @@ class AdvancedSpellingCorrector:
             'compile': 'compile', 'execute': 'execute', 'runn': 'run',
             'eror': 'error', 'exeption': 'exception', 'debug': 'debug',
             'macheen': 'machine', 'lernng': 'learning', 'neural': 'neural',
-            'netwok': 'network', 'deep': 'deep', 'ai': 'ai'
+            'netwok': 'network', 'deep': 'deep', 'ai': 'ai',
+            'patron': 'python'  # FIX: Prevent python -> patron
         }
         
+        # Enhanced tech terms with protection
         self.tech_terms = {
             'python', 'java', 'javascript', 'html', 'css', 'react', 'node',
             'database', 'sql', 'nosql', 'mongodb', 'mysql', 'postgresql',
@@ -63,7 +65,14 @@ class AdvancedSpellingCorrector:
             'cnn', 'rnn', 'lstm', 'transformer', 'gpt', 'bert',
             'computer vision', 'nlp', 'natural language processing',
             'data science', 'analytics', 'visualization', 'pandas', 'numpy',
-            'tensorflow', 'pytorch', 'keras', 'scikit', 'opencv'
+            'tensorflow', 'pytorch', 'keras', 'scikit', 'opencv',
+            'python'  # Explicitly protect 'python'
+        }
+        
+        # Protected words that should never be corrected
+        self.protected_words = {
+            'python', 'java', 'c++', 'html', 'css', 'sql', 'ai', 'api',
+            'json', 'xml', 'http', 'https', 'gpt', 'bert', 'cnn', 'rnn'
         }
         
         self.context_patterns = {
@@ -77,17 +86,19 @@ class AdvancedSpellingCorrector:
             'compare': ['and', 'with', 'to', 'between']
         }
         
-        logging.info("🔤 Advanced Spelling Corrector initialized")
+        logging.info("🔤 Enhanced Spelling Corrector initialized")
     
     def correct_text(self, text: str) -> str:
         """
-        Correct spelling and grammar with context awareness
+        Enhanced spelling correction with protected term preservation
         """
         if not text or len(text.strip()) < 2:
             return text
         
         original_text = text
-        text = text.lower().strip()
+        
+        # Step 0: Extract and protect technical terms before correction
+        protected_terms = self._extract_protected_terms(text)
         
         # Step 1: Quick common typo fixes
         text = self._fix_common_typos(text)
@@ -97,21 +108,76 @@ class AdvancedSpellingCorrector:
         words = text.split()
         
         for i, word in enumerate(words):
+            # Check if word is protected
+            clean_word = word.strip(string.punctuation).lower()
+            if clean_word in self.protected_words:
+                corrected_words.append(word)  # Keep original
+                continue
+                
             corrected_word = self._correct_word_with_context(word, words, i)
             corrected_words.append(corrected_word)
         
         corrected_text = ' '.join(corrected_words)
         
-        # Step 3: Grammar correction
-        corrected_text = self._fix_grammar(corrected_text)
+        # Step 3: Grammar correction (skip if mostly protected terms)
+        if not self._is_mostly_technical(text):
+            corrected_text = self._fix_grammar(corrected_text)
         
-        # Step 4: Capitalization and punctuation
+        # Step 4: Restore protected terms
+        corrected_text = self._restore_protected_terms(corrected_text, protected_terms)
+        
+        # Step 5: Capitalization and punctuation
         corrected_text = self._fix_capitalization(corrected_text)
         
         if corrected_text != original_text:
             logging.info(f"🔤 Corrected: '{original_text}' -> '{corrected_text}'")
         
         return corrected_text
+    
+    def _extract_protected_terms(self, text: str) -> Dict[str, str]:
+        """Extract and mark protected terms"""
+        protected = {}
+        words = text.split()
+        
+        for word in words:
+            clean_word = word.strip(string.punctuation).lower()
+            if clean_word in self.protected_words:
+                protected[clean_word] = word  # Store original casing
+        
+        return protected
+    
+    def _restore_protected_terms(self, text: str, protected_terms: Dict[str, str]) -> str:
+        """Restore protected terms to their original form"""
+        words = text.split()
+        restored_words = []
+        
+        for word in words:
+            clean_word = word.strip(string.punctuation).lower()
+            if clean_word in protected_terms:
+                # Replace with original protected term
+                original = protected_terms[clean_word]
+                # Preserve any punctuation from corrected version
+                if word != clean_word:
+                    # Transfer punctuation from corrected to original
+                    prefix = word[:len(word) - len(clean_word)] if word.startswith(clean_word) else ''
+                    suffix = word[len(clean_word):] if word.endswith(clean_word) else ''
+                    restored = prefix + original + suffix
+                else:
+                    restored = original
+                restored_words.append(restored)
+            else:
+                restored_words.append(word)
+        
+        return ' '.join(restored_words)
+    
+    def _is_mostly_technical(self, text: str) -> bool:
+        """Check if text contains mostly technical terms"""
+        words = text.lower().split()
+        if not words:
+            return False
+        
+        tech_word_count = sum(1 for word in words if word.strip(string.punctuation) in self.tech_terms)
+        return tech_word_count / len(words) > 0.3
     
     def _fix_common_typos(self, text: str) -> str:
         """Fix common typos using predefined dictionary"""
@@ -120,9 +186,9 @@ class AdvancedSpellingCorrector:
         
         for word in words:
             # Remove punctuation for checking
-            clean_word = word.strip(string.punctuation)
+            clean_word = word.strip(string.punctuation).lower()
             
-            if clean_word in self.common_typos:
+            if clean_word in self.common_typos and clean_word not in self.protected_words:
                 corrected_word = self.common_typos[clean_word]
                 # Preserve original punctuation
                 if word != clean_word:
@@ -134,82 +200,41 @@ class AdvancedSpellingCorrector:
         return ' '.join(corrected_words)
     
     def _correct_word_with_context(self, word: str, all_words: List[str], position: int) -> str:
-        """Correct word with context awareness"""
+        """Enhanced word correction with better protection"""
         clean_word = word.strip(string.punctuation)
         
-        # Skip very short words or numbers
-        if len(clean_word) <= 2 or clean_word.isdigit():
+        # Skip very short words, numbers, or protected terms
+        if (len(clean_word) <= 2 or clean_word.isdigit() or 
+            clean_word.lower() in self.protected_words):
             return word
         
-        # Check if it's a tech term that might be misspelled
-        if self._is_likely_tech_term(clean_word, all_words, position):
-            corrected = self._correct_tech_term(clean_word)
-            if corrected != clean_word:
-                return word.replace(clean_word, corrected)
-        
         # Use TextBlob for general spelling correction
-        blob = TextBlob(clean_word)
-        corrected = str(blob.correct())
-        
-        # Only accept correction if it's significantly different and makes sense
-        if (corrected != clean_word and 
-            self._is_valid_correction(clean_word, corrected, all_words, position)):
-            return word.replace(clean_word, corrected)
+        try:
+            blob = TextBlob(clean_word)
+            corrected = str(blob.correct())
+            
+            # Only accept correction if it's significantly different and makes sense
+            if (corrected != clean_word and 
+                self._is_valid_correction(clean_word, corrected, all_words, position)):
+                return word.replace(clean_word, corrected)
+        except Exception as e:
+            logging.debug(f"TextBlob correction failed for '{word}': {e}")
         
         return word
     
-    def _is_likely_tech_term(self, word: str, all_words: List[str], position: int) -> bool:
-        """Check if word is likely a tech term based on context"""
-        # Check previous words for tech context
-        tech_indicators = {'code', 'program', 'algorithm', 'data', 'function', 
-                          'class', 'object', 'variable', 'method', 'api'}
-        
-        if position > 0:
-            prev_word = all_words[position-1].strip(string.punctuation)
-            if prev_word in tech_indicators:
-                return True
-        
-        # Check if word resembles known tech terms
-        for tech_term in self.tech_terms:
-            if (self._calculate_similarity(word, tech_term) > 0.7 or
-                tech_term.startswith(word) or
-                word in tech_term):
-                return True
-        
-        return False
-    
-    def _correct_tech_term(self, word: str) -> str:
-        """Correct tech terms using similarity matching"""
-        best_match = word
-        best_similarity = 0
-        
-        for tech_term in self.tech_terms:
-            similarity = self._calculate_similarity(word, tech_term)
-            if similarity > best_similarity and similarity > 0.6:
-                best_similarity = similarity
-                best_match = tech_term
-        
-        return best_match
-    
-    def _calculate_similarity(self, word1: str, word2: str) -> float:
-        """Calculate similarity between two words"""
-        set1 = set(word1)
-        set2 = set(word2)
-        
-        intersection = len(set1.intersection(set2))
-        union = len(set1.union(set2))
-        
-        return intersection / union if union > 0 else 0
-    
     def _is_valid_correction(self, original: str, corrected: str, all_words: List[str], position: int) -> bool:
-        """Check if correction is valid in context"""
+        """Enhanced validation for corrections"""
         # Don't correct very short words
         if len(original) <= 2:
             return False
         
+        # Never correct protected terms
+        if original.lower() in self.protected_words or corrected.lower() in self.protected_words:
+            return False
+        
         # Check if correction follows context patterns
         if position > 0:
-            prev_word = all_words[position-1].strip(string.punctuation)
+            prev_word = all_words[position-1].strip(string.punctuation).lower()
             if (prev_word in self.context_patterns and 
                 corrected not in self.context_patterns[prev_word]):
                 return False
@@ -226,7 +251,8 @@ class AdvancedSpellingCorrector:
             blob = TextBlob(text)
             corrected = str(blob.correct())
             return corrected
-        except:
+        except Exception as e:
+            logging.debug(f"Grammar correction failed: {e}")
             return text
     
     def _fix_capitalization(self, text: str) -> str:

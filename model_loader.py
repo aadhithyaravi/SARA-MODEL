@@ -1,5 +1,6 @@
+# [file name]: model_loader.py
 """
-🎯 PRODIGY MODEL LOADER - Pattern-intent based reasoning with high accuracy
+🎯 PRODIGY MODEL LOADER - Fixed model loading with architecture compatibility
 """
 import torch
 import torch.nn as nn
@@ -80,10 +81,13 @@ class ModelLoader:
             self.is_loaded = True
     
     def _load_existing_model(self):
-        """Load existing model with architecture detection"""
+        """Load existing model with architecture detection and compatibility fixes"""
         try:
             state_dict = torch.load(self.model_path, map_location='cpu')
             logging.info(f"✅ Loading model from {self.model_path}")
+            
+            # FIX: Check for old model format and remap keys
+            state_dict = self._fix_model_keys(state_dict)
             
             # Detect architecture from state dict
             layer_sizes = self._analyze_architecture(state_dict)
@@ -96,34 +100,95 @@ class ModelLoader:
                     hidden_sizes=layer_sizes[1:-1],
                     output_size=self.output_size
                 )
-                self.model.load_state_dict(state_dict)
+                
+                # FIX: Load state dict with strict=False to handle minor mismatches
+                self.model.load_state_dict(state_dict, strict=False)
+                logging.info(f"📐 Model architecture: input={self.input_size}, output={self.output_size}")
             else:
                 self._create_compatible_model(state_dict)
                 
             self.model.eval()
-            logging.info(f"📐 Model architecture: input={self.input_size}, output={self.output_size}")
             
         except Exception as e:
             logging.warning(f"⚠️ Could not load existing model: {e}")
             self._create_fallback_model()
     
+    def _fix_model_keys(self, state_dict: Dict) -> Dict:
+        """Fix model key mismatches between old and new model formats"""
+        new_state_dict = {}
+        key_mappings = {
+            # Map old format (fc1, fc2, fc3) to new format (layers.0, layers.1, layers.2)
+            'fc1.weight': 'layers.0.weight',
+            'fc1.bias': 'layers.0.bias',
+            'fc2.weight': 'layers.1.weight', 
+            'fc2.bias': 'layers.1.bias',
+            'fc3.weight': 'layers.2.weight',
+            'fc3.bias': 'layers.2.bias'
+        }
+        
+        for old_key, new_key in key_mappings.items():
+            if old_key in state_dict:
+                new_state_dict[new_key] = state_dict[old_key]
+                logging.info(f"🔄 Remapped key: {old_key} -> {new_key}")
+            elif new_key in state_dict:
+                # Key is already in new format
+                new_state_dict[new_key] = state_dict[new_key]
+        
+        # If no mappings were found, return original state dict
+        if not new_state_dict:
+            logging.info("🔄 No key remapping needed, using original state dict")
+            return state_dict
+        
+        # Add any remaining keys that weren't mapped
+        for key, value in state_dict.items():
+            if key not in key_mappings and key not in new_state_dict.values():
+                new_state_dict[key] = value
+        
+        return new_state_dict
+    
     def _analyze_architecture(self, state_dict: Dict) -> list:
         """Analyze state dict to determine layer sizes"""
         layer_sizes = []
-        for key, tensor in state_dict.items():
-            if 'weight' in key and len(tensor.shape) == 2:
+        
+        # Look for layer weights in the state dict
+        weight_keys = [k for k in state_dict.keys() if 'weight' in k and 'layers' in k]
+        if not weight_keys:
+            # Try alternative naming patterns
+            weight_keys = [k for k in state_dict.keys() if 'weight' in k]
+        
+        # Sort keys to maintain layer order
+        weight_keys.sort()
+        
+        for key in weight_keys:
+            tensor = state_dict[key]
+            if len(tensor.shape) == 2:
                 if not layer_sizes:
                     layer_sizes.append(tensor.shape[1])  # input size
                 layer_sizes.append(tensor.shape[0])      # output size
-        return layer_sizes if len(layer_sizes) > 2 else None
+        
+        return layer_sizes if len(layer_sizes) > 1 else None
     
     def _create_compatible_model(self, state_dict: Dict):
         """Create model compatible with state dict"""
         try:
-            self.model = AdaptiveModel()
+            # Try to infer architecture from state dict
+            layer_sizes = self._analyze_architecture(state_dict)
+            if layer_sizes:
+                self.input_size = layer_sizes[0]
+                self.output_size = layer_sizes[-1]
+                hidden_sizes = layer_sizes[1:-1] if len(layer_sizes) > 2 else [64]
+                
+                self.model = AdaptiveModel(
+                    input_size=self.input_size,
+                    hidden_sizes=hidden_sizes,
+                    output_size=self.output_size
+                )
+            
+            # Load with strict=False to handle any remaining mismatches
             self.model.load_state_dict(state_dict, strict=False)
             logging.info("🔄 Loaded model with compatible architecture")
-        except:
+        except Exception as e:
+            logging.warning(f"⚠️ Compatible model creation failed: {e}")
             self._create_fallback_model()
     
     def _create_fallback_model(self):
@@ -139,7 +204,7 @@ class ModelLoader:
             # Load intents from your specific path
             intents_paths = [
                 "data/intents.json",
-                "models/intents.json",
+                "models/intents.json", 
                 "intents.json"
             ]
             
